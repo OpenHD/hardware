@@ -60,7 +60,7 @@ npm test
 npm run build    # writes dist/
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) to add hardware.
+See [CONTRIBUTING.md](CONTRIBUTING.md) to add hardware and [TODO.md](TODO.md) for what still needs checking.
 
 ## History
 

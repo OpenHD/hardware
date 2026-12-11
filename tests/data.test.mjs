@@ -83,3 +83,20 @@ test('CSV quotes separators and defuses formulas', () => {
   const csv = toCsv([{ id: 'a', name: 'x, "y"', tx_power: '=1+1', bands: ['2.4', '5.8'] }]);
   assert.equal(csv, 'id,name,tx_power,bands\na,"x, ""y""","\'=1+1","2.4; 5.8"\n');
 });
+
+test('support ranges: exceptions, exclusive ends, one status per line', async () => {
+  const { checkSupport, statusAt, supportByLine } = await import('../scripts/versions.mjs');
+  const s = { '2.6': 'supported', '2.6.2': 'unsupported', '>=3.0.0-rc1 <3.0.2': 'experimental', '3.0.2 - 3.0.5': 'supported' };
+  assert.deepEqual(checkSupport(s), []);
+  assert.equal(statusAt(s, '2.6.1'), 'supported');
+  assert.equal(statusAt(s, '2.6.2'), 'unsupported');
+  assert.equal(statusAt(s, '3.0.0-rc1'), 'experimental');
+  assert.equal(statusAt(s, '3.0.2'), 'supported');
+  assert.equal(statusAt(s, '3.0.6'), undefined);
+  assert.deepEqual(supportByLine(s, ['2.6', '3.0']), { '2.6': 'supported', '3.0': 'supported' });
+  assert.equal(checkSupport({ '2.6': 'supported', '>=2.6.3 <3.0': 'limited' }).length, 1, 'partial overlap is an error');
+  assert.equal(checkSupport({ 'two six': 'supported' }).length, 1);
+  const one = assemble({ ...db, chipsets: [{ id: 'x', name: 'X', support: { '>=2.6.3': 'supported', '2.6.0 - 2.6.2': 'unsupported' } }] });
+  assert.deepEqual(one.chipsets[0].support, { '2.6': 'supported' });
+  assert.ok(one.chipsets[0].support_ranges);
+});

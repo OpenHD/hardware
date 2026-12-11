@@ -45,6 +45,15 @@ One file per entry. The file name is the `id`.
 
 - `id`: lowercase, digits, dashes. **Never rename a published id** – Igor, the website and old links use it. Target ids are the slugs CI uploads images with.
 - `support`: status per OpenHD release line, e.g. `{"2.6": supported, "3.0": experimental}`. Values: `recommended`, `supported`, `experimental`, `limited`, `unsupported`. A missing line means "not known".
+  Keys can also be version ranges ([semver syntax](https://github.com/npm/node-semver#ranges)), so a change does not need one line per release:
+  ```yaml
+  support:
+    "2.6": supported           # the whole 2.6 line ...
+    "2.6.2": unsupported       # ... except 2.6.2 (the narrower key wins)
+    ">=3.0.0-rc1 <3.0.2": experimental   # lower end included, upper end excluded
+    "3.0.2 - 3.0.5": supported           # both ends included
+  ```
+  Ranges may overlap only if one lies completely inside the other. In `hardware.json`, `support` holds one status per line (the status of the line's newest release) so tables stay simple, and `support_ranges` keeps the ranges as written. `lines` lists the release lines.
 - `lifecycle`: `active`, `legacy` (works, not for new builds) or `discontinued` (OpenHD dropped it).
 - `docs`: path of the matching guide below the docs root of the website, e.g. `/hardware/raspberry`. The website adds the docs version.
 - `verified`: `true` once a maintainer has checked every value. Entries imported from the old website start without it; the website shows their numbers as unchecked.

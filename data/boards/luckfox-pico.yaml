@@ -5,5 +5,9 @@ target: pico
 platform_id: 25
 soc: RV1103 / RV1106
 form_factor: sbc
+notes: "3.0: RV1106 variants support intra refresh and recording to SD card."
+support:
+  "3.0": experimental
 sources:
   - Igor devices (igor.openhdfpv.org, 2026-12-11)
+  - OpenHD tester reports, 3.0 release candidate (2026-12)

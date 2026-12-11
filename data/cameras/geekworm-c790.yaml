@@ -13,10 +13,15 @@ field_of_use: HDMI Source Capture
 boards:
   - raspberry-pi-cm4
   - raspberry-pi-4b
-notes: 4 CSI lanes, up to 1080p@30fps. HDMI to CSI adapter with better bandwidth.
+  - radxa-zero-3w
+notes: |-
+  4 CSI lanes, up to 1080p@30fps. HDMI to CSI adapter with better bandwidth.
+
+  On the Radxa ZERO 3W (3.0) it reaches 1080p60; use the smaller 22-pin CSI connector.
 lifecycle: active
 support:
   "2.6": supported
+  "3.0": supported
 docs: /hardware/cameras/hdmi-cameras-rpi
 links:
   - type: buy
@@ -26,3 +31,4 @@ price:
 sources:
   - "website: docs/hardware/cameras.md"
   - "website: static/data/hardware-configurator.json"
+  - OpenHD tester reports, 3.0 release candidate (2026-12)

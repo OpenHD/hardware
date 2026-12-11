@@ -4,8 +4,11 @@ manufacturer: realtek
 since:
   "2.6": 2.6.3
 stbc_ldpc: false
-notes: Works without STBC/LDPC.
+notes: "Works without STBC/LDPC. Dropped with 2.6.4: OpenHD now supports only cards that can do both STBC and LDPC, which are always on."
+lifecycle: discontinued
 support:
   "2.6": supported
+  "3.0": unsupported
 sources:
   - "website: docs/hardware/wifi-adapters.md"
+  - OpenHD tester reports, 3.0 release candidate (2026-12)

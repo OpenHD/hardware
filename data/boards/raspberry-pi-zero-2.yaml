@@ -24,6 +24,12 @@ lifecycle: active
 support:
   "2.6": supported
 docs: /hardware/raspberry
+images:
+  - file: images/boards/raspberry-pi-zero-2.webp
+    alt: "Raspberry Pi Zero 2 W"
+    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Zero_2_W.jpg"
+    license: "CC-BY-SA-4.0"
+    author: "Laserlicht"
 price:
   range: very_low
 sources:

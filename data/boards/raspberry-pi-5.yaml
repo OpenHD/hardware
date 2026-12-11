@@ -6,6 +6,12 @@ platform_id: 13
 form_factor: sbc
 notes: Has no V4L2 H.264 hardware encoder and uses the PiSP libcamera pipeline (openhd_platform.h).
 docs: /hardware/raspberry
+images:
+  - file: images/boards/raspberry-pi-5.webp
+    alt: "Raspberry Pi 5"
+    source: "DietPi website (github.com/MichaIng/DietPi-Website, images/sbc_images/raspberrypi5.jpg)"
+    license: "CC-BY-SA-4.0"
+    author: "DietPi"
 sources:
   - Igor devices (igor.openhdfpv.org, 2026-12-11)
   - "OpenHD: ohd_common/inc/openhd_platform.h"

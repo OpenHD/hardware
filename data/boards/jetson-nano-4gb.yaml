@@ -13,6 +13,12 @@ lifecycle: discontinued
 support:
   "2.6": unsupported
 docs: /hardware/jetson
+images:
+  - file: images/boards/jetson-nano-4gb.webp
+    alt: "Jetson Nano 4GB"
+    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:NVIDIA_Jetson_Nano_Developer_Kit_(46967518914).jpg"
+    license: "CC-BY-SA-2.0"
+    author: "Thomas Amberg"
 sources:
   - "website: docs/hardware/jetson.md"
   - "website: docs/hardware/discontinued.md"

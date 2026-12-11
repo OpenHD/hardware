@@ -26,6 +26,12 @@ notes: Software support is in an early stage. Use it on the ground first, where 
 support:
   "2.6": supported
 docs: /hardware/radxa
+images:
+  - file: images/boards/radxa-rock-5a.webp
+    alt: "Radxa ROCK 5A"
+    source: "DietPi website (github.com/MichaIng/DietPi-Website, images/sbc_images/rock5a.jpg)"
+    license: "CC-BY-SA-4.0"
+    author: "DietPi"
 price:
   range: medium
 sources:

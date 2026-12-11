@@ -27,5 +27,5 @@ Open questions about the data. Fix the entry, tick the box (or delete the line) 
 ## Pictures and licenses
 
 - [ ] **Picture licenses:** the five photos taken over from the website (BLM8812EU, Taobao card, FLIR Boson 320, Hti-201, Hti-301) say "unknown". Find the source or replace them with own photos.
-- [ ] **More pictures:** most entries have none yet; see CONTRIBUTING.md for the rules.
+- [ ] **More pictures:** 18 board/camera photos added from DietPi-Website (CC BY-SA 4.0) and Wikimedia Commons. Still missing: CM4, Zero, Pi 3B mini, Luckfox, Orange Pi CM4, Rock 3B/3C, CM3, X20/X21, most cameras and WiFi adapters.
 - [ ] **Logos:** Arducam and VEYE use the sponsor logos from the website (colour PNG). A one-colour SVG would match the others.

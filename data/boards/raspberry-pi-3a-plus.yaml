@@ -25,6 +25,12 @@ lifecycle: active
 support:
   "2.6": supported
 docs: /hardware/raspberry
+images:
+  - file: images/boards/raspberry-pi-3a-plus.webp
+    alt: "Raspberry Pi 3A+"
+    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_3_Model_A%2B_(1)_(cropped).jpg"
+    license: "CC-BY-SA-4.0"
+    author: "Category:Seeed Studio [1]"
 price:
   range: low
 sources:

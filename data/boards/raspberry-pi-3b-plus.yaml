@@ -27,6 +27,12 @@ lifecycle: active
 support:
   "2.6": supported
 docs: /hardware/raspberry
+images:
+  - file: images/boards/raspberry-pi-3b-plus.webp
+    alt: "Raspberry Pi 3B+"
+    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_3_Model_B%2B.jpg"
+    license: "CC-BY-SA-4.0"
+    author: "the Raspberry Pi Foundation"
 price:
   range: low
 sources:

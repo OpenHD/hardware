@@ -21,12 +21,17 @@ encoding:
   - h265
 decoding: hardware
 latency_tier: low
-notes: Currently being worked on. Compact form factor.
+notes: |-
+  Currently being worked on. Compact form factor.
+
+  3.0: works as Air with CSI cameras (IMX708 tested). HDMI input through a 4-lane HDMI to CSI adapter such as the Geekworm C790 (22-pin connector) reaches 1080p60. 4K encoding is disabled on this board.
 support:
   "2.6": experimental
+  "3.0": experimental
 docs: /hardware/radxa
 price:
   range: low
 sources:
   - "website: docs/hardware/radxa.md"
   - "website: static/data/hardware-configurator.json"
+  - OpenHD tester reports, 3.0 release candidate (2026-12)

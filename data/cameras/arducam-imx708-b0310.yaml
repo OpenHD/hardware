@@ -14,11 +14,13 @@ field_of_use: Highest Quality
 boards:
   - radxa-rock-5b
   - radxa-rock-5a
+  - radxa-zero-3w
 part_number: B0310
 notes: Marked as recommended for Radxa, but noted that no compatible adapter appears to be available for the ROCK 5 yet. OpenHD does not support autofocus cameras; check that this is a fixed-focus variant.
 lifecycle: active
 support:
   "2.6": recommended
+  "3.0": supported
 docs: /hardware/cameras/radxa-cameras
 links:
   - type: vendor
@@ -28,3 +30,4 @@ price:
 sources:
   - "website: docs/hardware/cameras/radxa-cameras.md"
   - "website: static/data/hardware-configurator.json"
+  - OpenHD tester reports, 3.0 release candidate (2026-12)

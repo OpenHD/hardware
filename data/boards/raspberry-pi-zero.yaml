@@ -6,6 +6,8 @@ notes: "No longer supported: newer OpenHD features need more performance."
 lifecycle: discontinued
 support:
   "2.6": unsupported
+  "3.0": unsupported
 docs: /hardware/discontinued
 sources:
   - "website: docs/hardware/discontinued.md"
+  - OpenHD tester reports, 3.0 release candidate (2026-12)

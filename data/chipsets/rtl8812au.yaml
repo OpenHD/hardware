@@ -6,5 +6,7 @@ since:
 stbc_ldpc: true
 support:
   "2.6": supported
+  "3.0": supported
 sources:
   - "website: docs/hardware/wifi-adapters.md"
+  - OpenHD tester reports, 3.0 release candidate (2026-12)

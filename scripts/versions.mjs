@@ -41,9 +41,6 @@ export function statusAt(support = {}, version) {
   return narrowest === undefined ? undefined : support[narrowest];
 }
 
-/** Release lines ("2.6") a range touches, among the given lines. */
-const linesOf = (range, lines) => lines.filter((l) => semver.intersects(range, l));
-
 /** Every release line named by any bound of the given ranges, sorted. */
 export function linesIn(ranges) {
   const set = new Set();
@@ -62,16 +59,27 @@ export function linesIn(ranges) {
 
 /**
  * One status per release line, for tables: the status of the newest release of the
- * line. When no key covers the newest release, the keys touching the line decide:
- * their common status, or "limited" if they differ.
+ * line that any key covers (the newest release of all if a key is open-ended).
  */
 export function supportByLine(support = {}, lines = linesIn(Object.keys(support))) {
   const out = {};
   for (const l of lines) {
-    const latest = statusAt(support, `${l}.99999`);
-    if (latest !== undefined) { out[l] = latest; continue; }
-    const touching = [...new Set(Object.keys(support).filter((k) => linesOf(k, [l]).length).map((k) => support[k]))];
-    if (touching.length) out[l] = touching.length === 1 ? touching[0] : 'limited';
+    const [maj, min] = l.split('.').map(Number);
+    const candidates = [`${l}.99999`];
+    for (const k of Object.keys(support)) {
+      if (!semver.validRange(k, OPT)) continue;
+      for (const set of new semver.Range(k, OPT).set) for (const c of set) {
+        const v = c.semver;
+        if (!v.version || v.major !== maj || v.minor !== min) continue;
+        candidates.push(v.version);
+        if (c.operator === '<' && v.patch > 0 && !v.prerelease.length) candidates.push(`${maj}.${min}.${v.patch - 1}`);
+      }
+    }
+    candidates.sort((a, b) => semver.rcompare(a, b));
+    for (const v of candidates) {
+      const s = statusAt(support, v);
+      if (s !== undefined) { out[l] = s; break; }
+    }
   }
   return out;
 }

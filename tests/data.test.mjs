@@ -97,6 +97,6 @@ test('support ranges: exceptions, exclusive ends, one status per line', async ()
   assert.equal(checkSupport({ '2.6': 'supported', '>=2.6.3 <3.0': 'limited' }).length, 1, 'partial overlap is an error');
   assert.equal(checkSupport({ 'two six': 'supported' }).length, 1);
   const one = assemble({ ...db, chipsets: [{ id: 'x', name: 'X', support: { '>=2.6.3': 'supported', '2.6.0 - 2.6.2': 'unsupported' } }] });
-  assert.deepEqual(one.chipsets[0].support, { '2.6': 'supported' });
+  assert.deepEqual(one.chipsets[0].support, { '2.6': 'supported', '3.0': 'supported' }, 'open-ended range reaches 3.0');
   assert.ok(one.chipsets[0].support_ranges);
 });

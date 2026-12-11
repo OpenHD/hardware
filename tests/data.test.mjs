@@ -103,6 +103,7 @@ test('support ranges: exceptions, exclusive ends, one status per line', async ()
   assert.equal(checkSupport({ '3.0': 'supported', '<3.0.0': 'unsupported' }).length, 1, 'overlap only on 3.0 pre-releases is caught');
   assert.deepEqual(checkSupport({ '2.6': 'supported', '2.6.0 - 2.6.3 || 2.6.5': 'limited' }), [], 'split union inside a line');
   assert.equal(checkSupport({ '2.6.0 - 2.6.4 || >=2.6.5-0 <2.7.0-0': 'supported', '2.6': 'limited' }).length, 1, 'same versions written as a union');
+  assert.deepEqual(supportByLine({ '0.0': 'unsupported' }), { '0.0': 'unsupported' }, 'whole line 0.0');
   const one = assemble({ ...db, chipsets: [{ id: 'x', name: 'X', support: { '>=2.6.3': 'supported', '2.6.0 - 2.6.2': 'unsupported' } }] });
   assert.deepEqual(one.chipsets[0].support, { '2.6': 'supported', '3.0': 'supported' }, 'open-ended range reaches 3.0');
   assert.ok(one.chipsets[0].support_ranges);

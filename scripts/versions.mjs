@@ -64,6 +64,7 @@ export function linesIn(ranges) {
   const set = new Set();
   for (const r of ranges) {
     if (!semver.validRange(r, OPT)) continue;
+    if (LINE.test(r)) set.add(r); // "0.0" normalizes to a single upper bound
     for (const set_ of new semver.Range(r, OPT).set) {
       for (const c of set_) if (c.semver.version) {
         // "<3.0.0-0" is the upper end of 2.x, not part of 3.0

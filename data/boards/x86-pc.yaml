@@ -16,7 +16,7 @@ encoding:
 decoding: hardware
 latency_tier: low
 notes: |-
-  Performance depends on the hardware. Only Ubuntu 22.04 based distributions are supported. OpenHD needs special WiFi drivers and may interfere with your normal WiFi setup, so support will always be limited.
+  Performance depends on the hardware. 2.6: only Ubuntu 22.04 based distributions are supported. OpenHD needs special WiFi drivers and may interfere with your normal WiFi setup, so support will always be limited.
 
   3.0: a new x86 image is in the works, built as its own Debian-based distribution with full hardware acceleration. One image boots into a minimal or a desktop mode; there is no separate Ubuntu-based full image anymore.
 support:

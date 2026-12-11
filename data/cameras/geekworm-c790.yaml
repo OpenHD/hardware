@@ -6,6 +6,7 @@ type: hdmi-adapter
 max_resolution: 1920x1080
 max_fps:
   - 30
+  - 60
 csi_lanes: 4
 features:
   - hdmi_input
@@ -15,7 +16,7 @@ boards:
   - raspberry-pi-4b
   - radxa-zero-3w
 notes: |-
-  4 CSI lanes, up to 1080p@30fps. HDMI to CSI adapter with better bandwidth.
+  4 CSI lanes, 1080p@30fps on the Raspberry Pi. HDMI to CSI adapter with better bandwidth.
 
   On the Radxa ZERO 3W (3.0) it reaches 1080p60; use the smaller 22-pin CSI connector.
 lifecycle: active

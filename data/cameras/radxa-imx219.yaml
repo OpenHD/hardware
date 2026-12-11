@@ -17,7 +17,7 @@ docs: /hardware/cameras/radxa-cameras
 images:
   - file: images/cameras/radxa-imx219.webp
     alt: "IMX219 (Radxa)"
-    source: "Radxa documentation (github.com/radxa-docs/docs, static/img/accessories/camera-8m-219-01.webp)"
+    source: "Radxa documentation (github.com/radxa-docs/docs, static/img/accessories/camera-8m-219-01.webp); resized and converted to WebP"
     license: "CC-BY-4.0"
     author: "Radxa Computer (Shenzhen) Co., Ltd."
 price:

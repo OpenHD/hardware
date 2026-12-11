@@ -33,7 +33,7 @@ docs: /hardware/radxa
 images:
   - file: images/boards/radxa-rock-5b.webp
     alt: "Radxa ROCK 5B"
-    source: "DietPi website (github.com/MichaIng/DietPi-Website, images/sbc_images/rock5b.jpg)"
+    source: "DietPi website (github.com/MichaIng/DietPi-Website, images/sbc_images/rock5b.jpg); resized and converted to WebP"
     license: "CC-BY-SA-4.0"
     author: "DietPi"
 price:

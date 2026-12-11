@@ -96,6 +96,10 @@ test('support ranges: exceptions, exclusive ends, one status per line', async ()
   assert.deepEqual(supportByLine(s, ['2.6', '3.0']), { '2.6': 'supported', '3.0': 'supported' });
   assert.equal(checkSupport({ '2.6': 'supported', '>=2.6.3 <3.0': 'limited' }).length, 1, 'partial overlap is an error');
   assert.equal(checkSupport({ 'two six': 'supported' }).length, 1);
+  assert.deepEqual(supportByLine({ '>2.6.99999': 'supported' }, ['2.6']), { '2.6': 'supported' }, 'no fixed patch ceiling');
+  assert.deepEqual(supportByLine({ '>=3.0.0-rc1 <3.0.0-rc3': 'experimental', '3.0.0-rc1': 'unsupported' }, ['3.0']), { '3.0': 'experimental' }, 'interval after a bound counts');
+  assert.deepEqual(supportByLine({ '2.6.0 - 2.6.4': 'supported', '>=2.6.5 <2.7': 'unsupported' }, ['2.6']), { '2.6': 'unsupported' });
+  assert.deepEqual(supportByLine({ '>3.0.0 <3.0.2-rc1': 'supported' }, ['3.0']), { '3.0': 'supported' }, 'range ending before a prerelease');
   const one = assemble({ ...db, chipsets: [{ id: 'x', name: 'X', support: { '>=2.6.3': 'supported', '2.6.0 - 2.6.2': 'unsupported' } }] });
   assert.deepEqual(one.chipsets[0].support, { '2.6': 'supported', '3.0': 'supported' }, 'open-ended range reaches 3.0');
   assert.ok(one.chipsets[0].support_ranges);

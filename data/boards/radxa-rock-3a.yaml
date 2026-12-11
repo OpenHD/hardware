@@ -9,7 +9,7 @@ docs: /hardware/radxa
 images:
   - file: images/boards/radxa-rock-3a.webp
     alt: "Radxa ROCK 3A"
-    source: "DietPi website (github.com/MichaIng/DietPi-Website, images/sbc_images/rock3a.jpg)"
+    source: "DietPi website (github.com/MichaIng/DietPi-Website, images/sbc_images/rock3a.jpg); resized and converted to WebP"
     license: "CC-BY-SA-4.0"
     author: "DietPi"
 sources:

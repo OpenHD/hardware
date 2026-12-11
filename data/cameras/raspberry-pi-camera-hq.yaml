@@ -31,7 +31,7 @@ links:
 images:
   - file: images/cameras/raspberry-pi-camera-hq.webp
     alt: "Raspberry Pi Camera HQ (IMX477)"
-    source: "Raspberry Pi documentation (github.com/raspberrypi/documentation, documentation/asciidoc/accessories/camera/images/hq.jpg)"
+    source: "Raspberry Pi documentation (github.com/raspberrypi/documentation, documentation/asciidoc/accessories/camera/images/hq.jpg); resized and converted to WebP"
     license: "CC-BY-SA-4.0"
     author: "Raspberry Pi Ltd"
 price:

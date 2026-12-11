@@ -7,7 +7,7 @@ form_factor: sbc
 images:
   - file: images/boards/radxa-cubie-a7s.webp
     alt: "Radxa Cubie A7S"
-    source: "Radxa documentation (github.com/radxa-docs/docs, static/home/product-pictures/a7s.webp)"
+    source: "Radxa documentation (github.com/radxa-docs/docs, static/home/product-pictures/a7s.webp); resized and converted to WebP"
     license: "CC-BY-4.0"
     author: "Radxa Computer (Shenzhen) Co., Ltd."
 sources:

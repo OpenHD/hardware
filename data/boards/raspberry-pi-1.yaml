@@ -10,7 +10,7 @@ docs: /hardware/discontinued
 images:
   - file: images/boards/raspberry-pi-1.webp
     alt: "Raspberry Pi 1"
-    source: "DietPi website (github.com/MichaIng/DietPi-Website, images/sbc_images/raspberrypi1.jpg)"
+    source: "DietPi website (github.com/MichaIng/DietPi-Website, images/sbc_images/raspberrypi1.jpg); resized and converted to WebP"
     license: "CC-BY-SA-4.0"
     author: "DietPi"
 sources:

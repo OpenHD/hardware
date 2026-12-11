@@ -6,7 +6,7 @@ form_factor: sbc
 images:
   - file: images/boards/orange-pi-zero-3w.webp
     alt: "Orange Pi Zero 3W"
-    source: "DietPi website (github.com/MichaIng/DietPi-Website, images/sbc_images/orangepizero3w.webp)"
+    source: "DietPi website (github.com/MichaIng/DietPi-Website, images/sbc_images/orangepizero3w.webp); resized and converted to WebP"
     license: "CC-BY-SA-4.0"
     author: "DietPi"
 sources:

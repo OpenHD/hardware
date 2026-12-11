@@ -26,7 +26,7 @@ docs: /hardware/radxa
 images:
   - file: images/boards/radxa-cm3.webp
     alt: "Radxa CM3"
-    source: "Radxa documentation (github.com/radxa-docs/docs, static/home/product-pictures/cm3.webp)"
+    source: "Radxa documentation (github.com/radxa-docs/docs, static/home/product-pictures/cm3.webp); resized and converted to WebP"
     license: "CC-BY-4.0"
     author: "Radxa Computer (Shenzhen) Co., Ltd."
 price:

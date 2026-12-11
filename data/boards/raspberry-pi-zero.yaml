@@ -11,7 +11,7 @@ docs: /hardware/discontinued
 images:
   - file: images/boards/raspberry-pi-zero.webp
     alt: "Raspberry Pi Zero"
-    source: "Raspberry Pi documentation (github.com/raspberrypi/documentation, documentation/asciidoc/computers/raspberry-pi/images/zero.jpg)"
+    source: "Raspberry Pi documentation (github.com/raspberrypi/documentation, documentation/asciidoc/computers/raspberry-pi/images/zero.jpg); resized and converted to WebP"
     license: "CC-BY-SA-4.0"
     author: "Raspberry Pi Ltd"
 sources:

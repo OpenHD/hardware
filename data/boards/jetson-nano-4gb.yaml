@@ -16,7 +16,7 @@ docs: /hardware/jetson
 images:
   - file: images/boards/jetson-nano-4gb.webp
     alt: "Jetson Nano 4GB"
-    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:NVIDIA_Jetson_Nano_Developer_Kit_(46967518914).jpg"
+    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:NVIDIA_Jetson_Nano_Developer_Kit_(46967518914).jpg; resized and converted to WebP"
     license: "CC-BY-SA-2.0"
     author: "Thomas Amberg"
 sources:

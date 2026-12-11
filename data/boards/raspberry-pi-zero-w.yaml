@@ -11,7 +11,7 @@ docs: /hardware/discontinued
 images:
   - file: images/boards/raspberry-pi-zero-w.webp
     alt: "Raspberry Pi Zero W"
-    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Zero_W_(32974172980)_(cropped).jpg"
+    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Zero_W_(32974172980)_(cropped).jpg; resized and converted to WebP"
     license: "CC-BY-SA-2.0"
     author: "Les Pounder from Blackpool, UK"
 sources:

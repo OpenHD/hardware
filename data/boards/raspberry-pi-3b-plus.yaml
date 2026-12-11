@@ -30,7 +30,7 @@ docs: /hardware/raspberry
 images:
   - file: images/boards/raspberry-pi-3b-plus.webp
     alt: "Raspberry Pi 3B+"
-    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_3_Model_B%2B.jpg"
+    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_3_Model_B%2B.jpg; resized and converted to WebP"
     license: "CC-BY-SA-4.0"
     author: "the Raspberry Pi Foundation"
 price:

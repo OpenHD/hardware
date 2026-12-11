@@ -57,28 +57,29 @@ export function linesIn(ranges) {
   return [...set].sort((a, b) => semver.compare(`${a}.0`, `${b}.0`));
 }
 
+/** The smallest version above v (no version lies between them). */
+const justAbove = (v) => (v.prerelease.length ? `${v.version}.0` : `${v.major}.${v.minor}.${v.patch + 1}-0`);
+
 /**
- * One status per release line, for tables: the status of the newest release of the
- * line that any key covers (the newest release of all if a key is open-ended).
+ * One status per release line, for tables: the status of the newest version of the
+ * line that any key covers. Statuses change only at the bounds of the keys, so it is
+ * enough to look at each bound and at the version just above it.
  */
 export function supportByLine(support = {}, lines = linesIn(Object.keys(support))) {
   const out = {};
   for (const l of lines) {
-    const [maj, min] = l.split('.').map(Number);
-    const candidates = [`${l}.99999`];
+    const candidates = [`${l}.0-0`];
     for (const k of Object.keys(support)) {
       if (!semver.validRange(k, OPT)) continue;
       for (const set of new semver.Range(k, OPT).set) for (const c of set) {
-        const v = c.semver;
-        if (!v.version || v.major !== maj || v.minor !== min) continue;
-        candidates.push(v.version);
-        if (c.operator === '<' && v.patch > 0 && !v.prerelease.length) candidates.push(`${maj}.${min}.${v.patch - 1}`);
+        if (!c.semver.version) continue;
+        candidates.push(c.semver.version, justAbove(c.semver));
       }
     }
-    candidates.sort((a, b) => semver.rcompare(a, b));
-    for (const v of candidates) {
-      const s = statusAt(support, v);
-      if (s !== undefined) { out[l] = s; break; }
+    const inLine = candidates.filter((v) => semver.satisfies(v, l, OPT)).sort((x, y) => semver.rcompare(x, y));
+    for (const v of inLine) {
+      const st = statusAt(support, v);
+      if (st !== undefined) { out[l] = st; break; }
     }
   }
   return out;

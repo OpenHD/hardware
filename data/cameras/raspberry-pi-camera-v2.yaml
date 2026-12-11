@@ -28,7 +28,7 @@ links:
 images:
   - file: images/cameras/raspberry-pi-camera-v2.webp
     alt: "Raspberry Pi Camera V2 (IMX219)"
-    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Camera_Module_v2_with_ribbon.jpg"
+    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Camera_Module_v2_with_ribbon.jpg; resized and converted to WebP"
     license: "CC-BY-SA-4.0"
     author: "the Raspberry Pi Foundation"
 price:

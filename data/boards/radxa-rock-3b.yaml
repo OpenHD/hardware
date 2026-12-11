@@ -9,7 +9,7 @@ docs: /hardware/radxa
 images:
   - file: images/boards/radxa-rock-3b.webp
     alt: "Radxa ROCK 3B"
-    source: "Radxa documentation (github.com/radxa-docs/docs, static/home/product-pictures/rock3b.webp)"
+    source: "Radxa documentation (github.com/radxa-docs/docs, static/home/product-pictures/rock3b.webp); resized and converted to WebP"
     license: "CC-BY-4.0"
     author: "Radxa Computer (Shenzhen) Co., Ltd."
 sources:

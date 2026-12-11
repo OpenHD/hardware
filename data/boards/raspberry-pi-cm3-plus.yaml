@@ -34,7 +34,7 @@ docs: /hardware/raspberry
 images:
   - file: images/boards/raspberry-pi-cm3-plus.webp
     alt: "Raspberry Pi Compute Module 3+"
-    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Compute_Module_3%2B_-_16GB.jpg"
+    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_Compute_Module_3%2B_-_16GB.jpg; resized and converted to WebP"
     license: "CC-BY-2.0"
     author: "SparkFun Electronics"
 price:

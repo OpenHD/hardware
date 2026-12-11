@@ -9,7 +9,7 @@ docs: /hardware/raspberry
 images:
   - file: images/boards/raspberry-pi-5.webp
     alt: "Raspberry Pi 5"
-    source: "DietPi website (github.com/MichaIng/DietPi-Website, images/sbc_images/raspberrypi5.jpg)"
+    source: "DietPi website (github.com/MichaIng/DietPi-Website, images/sbc_images/raspberrypi5.jpg); resized and converted to WebP"
     license: "CC-BY-SA-4.0"
     author: "DietPi"
 sources:

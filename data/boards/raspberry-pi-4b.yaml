@@ -32,7 +32,7 @@ docs: /hardware/raspberry
 images:
   - file: images/boards/raspberry-pi-4b.webp
     alt: "Raspberry Pi 4B"
-    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Top.jpg"
+    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Top.jpg; resized and converted to WebP"
     license: "CC-BY-SA-4.0"
     author: "Laserlicht"
 price:

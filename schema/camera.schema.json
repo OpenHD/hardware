@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openhd.github.io/hardware/schema/camera.schema.json",
+  "title": "Camera or video input",
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/base" }],
+  "unevaluatedProperties": false,
+  "required": ["manufacturer", "interface"],
+  "properties": {
+    "interface": { "enum": ["csi", "usb", "hdmi", "ip"] },
+    "type": { "enum": ["normal", "low-light", "thermal", "hdmi-adapter", "ip"], "default": "normal" },
+    "sensor": { "type": "string" },
+    "lens": { "type": "string" },
+    "max_resolution": { "type": "string", "pattern": "^[0-9]+x[0-9]+$" },
+    "max_fps": { "type": "array", "items": { "type": "number" }, "description": "Frame rates the camera offers at max resolution, e.g. [9, 60]" },
+    "csi_lanes": { "type": "integer", "enum": [1, 2, 4] },
+    "features": { "type": "array", "uniqueItems": true, "items": { "enum": ["hdr", "wide_angle", "high_quality", "compact", "lightweight", "low_light", "starvis", "thermal", "hdmi_input", "interchangeable_lens", "autofocus", "ir_cut"] } },
+    "field_of_use": { "type": "string" },
+    "driver": { "type": "string", "description": "Overlay or pipeline, e.g. libcamera_imx708, MMAL, veye_cam2m" },
+    "boards": { "type": "array", "uniqueItems": true, "items": { "$ref": "common.schema.json#/$defs/id" }, "description": "Boards it is known to work with (data/boards)" },
+    "part_number": { "type": "string" }
+  }
+}

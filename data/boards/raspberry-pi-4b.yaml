@@ -1,0 +1,36 @@
+id: raspberry-pi-4b
+name: Raspberry Pi 4B
+manufacturer: raspberry-pi
+target: raspberry-pi-2-4
+platform_id: 11
+form_factor: sbc
+roles:
+  - air
+  - ground
+ranking:
+  air: 2
+  ground: 2
+interfaces:
+  - csi
+  - usb3
+  - usb2
+  - hdmi_out
+  - gpio
+  - ethernet
+encoding:
+  - h264
+decoding: hardware
+latency_tier: medium
+power:
+  voltage: 5V
+  current_max: 3A
+  idle: 3W
+lifecycle: active
+support:
+  "2.6": recommended
+docs: /hardware/raspberry
+price:
+  range: low
+sources:
+  - "website: docs/hardware/raspberry.md"
+  - "website: static/data/hardware-configurator.json"

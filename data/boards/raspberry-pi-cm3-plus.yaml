@@ -1,0 +1,38 @@
+id: raspberry-pi-cm3-plus
+name: Raspberry Pi Compute Module 3+
+aliases:
+  - Raspberry Pi Compute Module CM3+
+  - CM3+
+manufacturer: raspberry-pi
+target: raspberry-cm3-4
+platform_id: 10
+form_factor: compute-module
+roles:
+  - air
+  - ground
+ranking:
+  air: 7
+  ground: 5
+interfaces:
+  - csi
+  - usb2
+  - hdmi_out
+  - gpio
+encoding:
+  - h264
+decoding: hardware
+latency_tier: medium
+power:
+  voltage: 5V
+  current_max: 2.5A
+  idle: 2W
+notes: Needs a carrier board. As Air, dual cameras need a dt-blob.bin for your carrier board. As Ground, the carrier board needs HDMI and (multiple) USB ports.
+lifecycle: active
+support:
+  "2.6": supported
+docs: /hardware/raspberry
+price:
+  range: medium
+sources:
+  - "website: docs/hardware/raspberry.md"
+  - "website: static/data/hardware-configurator.json"

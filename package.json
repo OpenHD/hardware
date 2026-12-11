@@ -1,0 +1,20 @@
+{
+  "name": "openhd-hardware",
+  "private": true,
+  "type": "module",
+  "description": "OpenHD hardware database",
+  "scripts": {
+    "check": "node scripts/format.mjs --check && node scripts/build.mjs --check",
+    "format": "node scripts/format.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "yaml": "^2.9.1"
+  }
+}

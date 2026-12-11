@@ -1,0 +1,14 @@
+id: openhd-x20
+name: OpenHD X20
+manufacturer: openhd
+summary: "OpenHD's own hardware: carefully selected components for the lowest latency."
+target: x20
+platform_id: 30
+soc: Allwinner
+form_factor: integrated
+notes: Select the exact variant in the ImageWriter. Some images already have a fixed Air role. Check board revision, camera and recovery mode before choosing an artifact.
+docs: /hardware/custom-hardware
+sources:
+  - Igor devices (igor.openhdfpv.org, 2026-12-11)
+  - "website: versioned_docs/version-3.0/hardware/custom-hardware.md"
+  - "website: static/data/hardware-configurator.json"

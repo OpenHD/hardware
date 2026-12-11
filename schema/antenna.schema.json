@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openhd.github.io/hardware/schema/antenna.schema.json",
+  "title": "Antenna",
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/base" }],
+  "unevaluatedProperties": false,
+  "properties": {
+    "type": { "enum": ["omni", "directional"] },
+    "design": { "type": "string", "description": "e.g. patch, biquad, panel, PCB" },
+    "polarization": { "type": "string" },
+    "band": { "type": "string", "description": "As stated, e.g. 5.8, 5.2-5.3, 2.4 / 5.8 (GHz)" },
+    "gain_dbi": { "type": "number" },
+    "diy": { "type": "boolean" }
+  }
+}

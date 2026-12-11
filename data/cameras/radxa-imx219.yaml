@@ -1,0 +1,21 @@
+id: radxa-imx219
+name: IMX219 (Radxa)
+manufacturer: generic
+interface: csi
+type: normal
+sensor: IMX219
+max_resolution: 3280x2464
+max_fps:
+  - 30
+csi_lanes: 2
+field_of_use: Normal
+notes: There currently appears to be no compatible adapter or camera with this sensor for the ROCK 5.
+lifecycle: active
+support:
+  "2.6": limited
+docs: /hardware/cameras/radxa-cameras
+price:
+  range: low
+sources:
+  - "website: docs/hardware/cameras/radxa-cameras.md"
+  - "website: static/data/hardware-configurator.json"

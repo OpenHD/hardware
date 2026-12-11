@@ -1,0 +1,12 @@
+id: speedybee-f405-wing
+name: SpeedyBee F405 Wing
+manufacturer: speedybee
+mcu: F405
+support:
+  "2.6": recommended
+docs: /hardware/flightControllers
+links:
+  - type: vendor
+    url: https://www.speedybee.com/speedybee-f405-wing-app-fixed-wing-flight-controller/
+sources:
+  - "website: docs/hardware/flightControllers.md"

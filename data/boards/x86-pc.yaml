@@ -1,0 +1,26 @@
+id: x86-pc
+name: x86 desktop or laptop
+aliases:
+  - X86 Desktop/Laptop
+  - Intel / AMD systems
+manufacturer: x86
+summary: Run OpenHD Ground and QOpenHD from a USB stick or install the packages on Ubuntu 22.04.
+target: x86
+platform_id: 1
+form_factor: pc
+roles:
+  - ground
+encoding:
+  - h264
+  - h265
+decoding: hardware
+latency_tier: low
+notes: Performance depends on the hardware. Only Ubuntu 22.04 based distributions are supported. OpenHD needs special WiFi drivers and may interfere with your normal WiFi setup, so support will always be limited.
+support:
+  "2.6": supported
+docs: /hardware/X86
+price:
+  range: varies
+sources:
+  - "website: docs/hardware/X86.md"
+  - "website: static/data/hardware-configurator.json"

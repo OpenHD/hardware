@@ -1,0 +1,29 @@
+id: radxa-core3566
+name: Radxa Core3566
+aliases:
+  - Core3566
+manufacturer: radxa
+form_factor: sbc
+roles:
+  - air
+  - ground
+interfaces:
+  - csi
+  - usb3
+  - usb2
+  - hdmi_out
+  - gpio
+encoding:
+  - h264
+  - h265
+decoding: hardware
+latency_tier: low
+notes: Currently being worked on. May have limited camera compatibility.
+support:
+  "2.6": experimental
+docs: /hardware/radxa
+price:
+  range: medium
+sources:
+  - "website: docs/hardware/radxa.md"
+  - "website: static/data/hardware-configurator.json"

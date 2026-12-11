@@ -1,0 +1,42 @@
+name: Suggest hardware or a correction
+description: Tell us about a board, camera, WiFi adapter or antenna that works (or doesn't) with OpenHD
+labels: [hardware]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [Board, Camera, WiFi adapter, Antenna, Flight controller, Other]
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Exact name and revision
+      description: Manufacturer, model and version, e.g. "ASUS USB-AC56 rev. A1". Revisions often use other chipsets.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: OpenHD version you tested
+      placeholder: 2.6.4
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options: [Works well, Works with limitations, Does not work, Correction of an existing entry]
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Setup (Air/Ground, board), what works and what doesn't, links to the product, lsusb output for WiFi adapters.
+  - type: textarea
+    id: picture
+    attributes:
+      label: Picture (optional)
+      description: Only pictures you took yourself or may share. Say under which license (e.g. CC-BY-4.0).

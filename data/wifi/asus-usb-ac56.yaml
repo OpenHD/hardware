@@ -1,0 +1,31 @@
+id: asus-usb-ac56
+name: ASUS USB-AC56
+manufacturer: asus
+summary: "The most popular choice for OpenHD: small, widely available, often $30 or less used or on sale."
+chipset: rtl8812au
+bands:
+  - "2.4"
+  - "5.8"
+recommended_band: "5.8"
+tx_power: 500mW
+tx_power_mw: 500
+antennas:
+  - count: 1
+    connector: rp-sma
+  - count: 1
+    connector: ms156
+stbc_ldpc: true
+recommended_list: true
+fcc_id: MSQ-USBAC56
+notes: One internal antenna; the second antenna is optional and connects via RP-SMA. We recommend 5.8 GHz.
+support:
+  "2.6": recommended
+docs: /hardware/wifi-adapters
+links:
+  - type: fcc
+    url: https://fccid.io/MSQ-USBAC56
+price:
+  range: medium
+sources:
+  - "website: docs/hardware/wifi-adapters.md"
+  - "website: static/data/hardware-configurator.json"

@@ -1,0 +1,32 @@
+id: arducam-imx519-mini
+name: Arducam IMX519 MINI
+manufacturer: arducam
+interface: csi
+type: normal
+sensor: IMX519
+max_resolution: 4656x3496
+max_fps:
+  - 30
+csi_lanes: 2
+features:
+  - high_quality
+field_of_use: HQ Mini, fixed focus
+boards:
+  - raspberry-pi-cm4
+  - raspberry-pi-4b
+  - raspberry-pi-3b-plus
+part_number: B0391
+notes: libcamera_imx519 support. High quality mini camera with fixed focus.
+lifecycle: active
+support:
+  "2.6": supported
+docs: /hardware/cameras
+links:
+  - type: buy
+    url: https://www.arducam.com/product/arducam-mini-16mp-imx519-camera-module-for-raspberry-pi-zero-b0391/
+price:
+  usd: 35
+  range: medium
+sources:
+  - "website: docs/hardware/cameras.md"
+  - "website: static/data/hardware-configurator.json"

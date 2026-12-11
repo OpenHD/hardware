@@ -1,0 +1,18 @@
+id: jetson-nano-2gb
+name: Jetson Nano 2GB
+manufacturer: nvidia
+target: jetson
+form_factor: sbc
+roles:
+  - air
+encoding:
+  - h264
+  - h265
+notes: Supported as Air from 2.2-evo to 2.3-evo (capable H.265 encoder), never officially as Ground. Discontinued because NVIDIA stopped updating the Jetson software; experienced developers can build their own images.
+lifecycle: discontinued
+support:
+  "2.6": unsupported
+docs: /hardware/jetson
+sources:
+  - "website: docs/hardware/jetson.md"
+  - "website: docs/hardware/discontinued.md"

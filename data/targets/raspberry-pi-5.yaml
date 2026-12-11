@@ -1,0 +1,5 @@
+id: raspberry-pi-5
+name: Raspberry Pi 5
+manufacturer: raspberry-pi
+position: 60
+docs: /hardware/raspberry

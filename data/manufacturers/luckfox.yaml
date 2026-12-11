@@ -1,0 +1,11 @@
+id: luckfox
+name: Luckfox
+description: Aura, Pico and Lyra
+logo:
+  file: images/manufacturers/luckfox.svg
+  alt: Luckfox logo
+  source: OpenHD website (img/manufacturers/luckfox-mono.svg)
+  license: trademark of its owner, used to name the manufacturer
+imagewriter:
+  icon: luckfox
+  position: 40

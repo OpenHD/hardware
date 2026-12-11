@@ -1,0 +1,33 @@
+id: flir-boson-640
+name: FLIR Boson 640
+manufacturer: flir
+interface: usb
+type: thermal
+sensor: FLIR
+lens: Germanium
+max_resolution: 640x512
+max_fps:
+  - 9
+  - 60
+features:
+  - thermal
+field_of_use: Thermal
+boards:
+  - raspberry-pi-cm4
+  - raspberry-pi-4b
+  - raspberry-pi-3b-plus
+  - x86-pc
+notes: 640x512, 9hz/60hz, FLIR sensor, Germanium lens. High-end thermal camera.
+lifecycle: active
+support:
+  "2.6": supported
+docs: /hardware/cameras/special-camera
+links:
+  - type: vendor
+    url: https://www.flir.com/products/boson/
+price:
+  range: very_high
+sources:
+  - "website: docs/hardware/cameras.md"
+  - "website: docs/hardware/cameras/special-camera.md"
+  - "website: static/data/hardware-configurator.json"

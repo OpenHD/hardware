@@ -1,0 +1,25 @@
+id: tenda-u12
+name: Tenda U12
+manufacturer: tenda
+chipset: rtl8812au
+bands:
+  - "2.4"
+  - "5.8"
+recommended_band: "5.8"
+tx_power: 60mW
+tx_power_mw: 60
+antennas:
+  - count: 2
+    connector: ms156
+  - count: 2
+    connector: internal
+stbc_ldpc: true
+recommended_list: true
+support:
+  "2.6": supported
+docs: /hardware/wifi-adapters
+price:
+  range: low
+sources:
+  - "website: docs/hardware/wifi-adapters.md"
+  - "website: static/data/hardware-configurator.json"

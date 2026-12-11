@@ -1,0 +1,31 @@
+id: arducam-imx462-b0333
+name: Arducam IMX462 B0333 (Radxa)
+manufacturer: arducam
+interface: csi
+type: low-light
+sensor: IMX462
+max_resolution: 1920x1080
+max_fps:
+  - 60
+csi_lanes: 2
+features:
+  - low_light
+  - starvis
+field_of_use: Low Light
+boards:
+  - radxa-rock-5b
+  - radxa-rock-5a
+part_number: B0333
+notes: Marked as recommended for Radxa, but noted that no compatible adapter appears to be available for the ROCK 5 yet.
+lifecycle: active
+support:
+  "2.6": recommended
+docs: /hardware/cameras/radxa-cameras
+links:
+  - type: vendor
+    url: https://www.arducam.com/
+price:
+  range: medium
+sources:
+  - "website: docs/hardware/cameras/radxa-cameras.md"
+  - "website: static/data/hardware-configurator.json"

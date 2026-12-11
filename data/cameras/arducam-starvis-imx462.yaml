@@ -1,0 +1,35 @@
+id: arducam-starvis-imx462
+name: Arducam STARVIS IMX462
+manufacturer: arducam
+interface: csi
+type: low-light
+sensor: IMX462
+max_resolution: 1920x1080
+max_fps:
+  - 60
+features:
+  - low_light
+  - starvis
+  - ir_cut
+field_of_use: Ultra Low Light
+driver: libcamera_imx462
+boards:
+  - raspberry-pi-cm4
+  - raspberry-pi-4b
+  - raspberry-pi-3b-plus
+  - raspberry-pi-zero-2
+lifecycle: active
+support:
+  "2.6": recommended
+docs: /hardware/cameras
+links:
+  - type: buy
+    url: https://www.uctronics.com/arducam-2mp-ultra-low-light-starvis-imx462-motorized-ir-cut-camera-for-raspberry-pi.html
+  - type: vendor
+    url: https://www.arducam.com/openhd/
+price:
+  usd: 60
+  range: medium
+sources:
+  - "website: docs/hardware/cameras.md"
+  - "website: static/data/hardware-configurator.json"

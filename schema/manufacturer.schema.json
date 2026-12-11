@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openhd.github.io/hardware/schema/manufacturer.schema.json",
+  "title": "Manufacturer",
+  "type": "object",
+  "required": ["id", "name"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "description": { "type": "string", "maxLength": 255 },
+    "website": { "type": "string", "format": "uri" },
+    "logo": { "$ref": "common.schema.json#/$defs/image" },
+    "imagewriter": { "type": "object", "additionalProperties": false, "required": ["icon", "position"],
+      "description": "Set for manufacturers that have images. Igor and the ImageWriter use these values.",
+      "properties": {
+        "icon": { "enum": ["openhd", "raspberrypi", "radxa", "luckfox", "orangepi", "orqa", "uxv", "x86", "more"],
+          "description": "Built into the ImageWriter; a new icon needs an ImageWriter release first" },
+        "position": { "type": "integer" } } }
+  }
+}

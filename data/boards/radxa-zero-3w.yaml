@@ -1,0 +1,32 @@
+id: radxa-zero-3w
+name: Radxa ZERO 3W
+aliases:
+  - Radxa Zero3W
+manufacturer: radxa
+target: zero3w
+platform_id: 20
+soc: RK3566
+form_factor: sbc
+roles:
+  - air
+  - ground
+interfaces:
+  - csi
+  - usb3
+  - usb2
+  - hdmi_out
+  - gpio
+encoding:
+  - h264
+  - h265
+decoding: hardware
+latency_tier: low
+notes: Currently being worked on. Compact form factor.
+support:
+  "2.6": experimental
+docs: /hardware/radxa
+price:
+  range: low
+sources:
+  - "website: docs/hardware/radxa.md"
+  - "website: static/data/hardware-configurator.json"

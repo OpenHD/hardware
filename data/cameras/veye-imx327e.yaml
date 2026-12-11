@@ -1,0 +1,31 @@
+id: veye-imx327e
+name: VEYE IMX 327E
+manufacturer: veye
+interface: csi
+type: low-light
+sensor: IMX327
+max_resolution: 1920x1080
+max_fps:
+  - 60
+csi_lanes: 2
+features:
+  - low_light
+field_of_use: Low Light
+boards:
+  - raspberry-pi-cm4
+  - raspberry-pi-4b
+  - raspberry-pi-3b-plus
+notes: veye_cam2m overlay support. Professional low-light camera.
+lifecycle: active
+support:
+  "2.6": supported
+docs: /hardware/cameras
+links:
+  - type: vendor
+    url: http://www.veye.cc/en/product/veye-mipi-327e/
+price:
+  usd: 90
+  range: high
+sources:
+  - "website: docs/hardware/cameras.md"
+  - "website: static/data/hardware-configurator.json"

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openhd.github.io/hardware/schema/flight-controller.schema.json",
+  "title": "Flight controller",
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/base" }],
+  "unevaluatedProperties": false,
+  "properties": {
+    "mcu": { "type": "string", "description": "e.g. F405, H743" },
+    "firmware": { "type": "array", "uniqueItems": true, "items": { "$ref": "common.schema.json#/$defs/id" }, "description": "data/fc-firmware ids" }
+  }
+}

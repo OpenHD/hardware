@@ -1,0 +1,5 @@
+id: raspberry-cm0
+name: Raspberry CM0
+manufacturer: raspberry-pi
+position: 50
+docs: /hardware/raspberry

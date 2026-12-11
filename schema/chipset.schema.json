@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openhd.github.io/hardware/schema/chipset.schema.json",
+  "title": "WiFi chipset",
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/base" }],
+  "unevaluatedProperties": false,
+  "properties": {
+    "since": { "type": "object", "propertyNames": { "$ref": "common.schema.json#/$defs/line" }, "additionalProperties": { "type": "string" },
+      "description": "First version per line that supports it, e.g. {\"2.6\": \"2.6.3\"}" },
+    "stbc_ldpc": { "type": "boolean" },
+    "bands": { "type": "array", "uniqueItems": true, "items": { "enum": ["2.4", "5.8"] } }
+  }
+}

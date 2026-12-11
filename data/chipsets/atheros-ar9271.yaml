@@ -1,0 +1,9 @@
+id: atheros-ar9271
+name: Atheros (e.g. AR9271)
+manufacturer: generic
+notes: "Dropped with OpenHD 2.5: 40 MHz channels and the usual FPV/DJI/HDZero/Walksnail frequencies do not work with Atheros chipsets."
+lifecycle: discontinued
+support:
+  "2.6": unsupported
+sources:
+  - "website: docs/hardware/wifi-adapters.md"

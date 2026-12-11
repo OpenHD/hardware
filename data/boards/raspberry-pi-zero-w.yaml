@@ -1,0 +1,11 @@
+id: raspberry-pi-zero-w
+name: Raspberry Pi Zero W
+manufacturer: raspberry-pi
+form_factor: sbc
+notes: "No longer supported: newer OpenHD features need more performance."
+lifecycle: discontinued
+support:
+  "2.6": unsupported
+docs: /hardware/discontinued
+sources:
+  - "website: docs/hardware/discontinued.md"

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openhd.github.io/hardware/schema/wifi.schema.json",
+  "title": "WiFi adapter",
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/base" }],
+  "unevaluatedProperties": false,
+  "required": ["chipset"],
+  "properties": {
+    "chipset": { "$ref": "common.schema.json#/$defs/id" },
+    "bands": { "type": "array", "uniqueItems": true, "items": { "enum": ["2.4", "5.8"] } },
+    "recommended_band": { "enum": ["2.4", "5.8"] },
+    "tx_power": { "type": "string", "description": "As stated, e.g. 500mW, <50mW, unknown (low)" },
+    "tx_power_mw": { "type": "number", "description": "Number for sorting and filters; leave out when unknown" },
+    "antennas": { "type": "array", "items": { "type": "object", "required": ["count", "connector"], "additionalProperties": false,
+      "properties": { "count": { "type": "integer", "minimum": 1 }, "connector": { "enum": ["rp-sma", "sma", "u.fl", "ms156", "internal"] } } } },
+    "stbc_ldpc": { "type": "boolean" },
+    "recommended_list": { "type": "boolean", "description": "Listed among the tested adapters on the WiFi page" },
+    "fcc_id": { "type": "string" },
+    "usb_ids": { "type": "array", "items": { "type": "string", "pattern": "^[0-9a-f]{4}:[0-9a-f]{4}$" }, "description": "vendor:product as lsusb prints it" }
+  }
+}

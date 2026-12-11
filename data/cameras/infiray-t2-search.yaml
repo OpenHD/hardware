@@ -1,0 +1,29 @@
+id: infiray-t2-search
+name: Infiray T2 search
+manufacturer: infiray
+interface: usb
+type: thermal
+sensor: iRay
+lens: Germanium
+max_resolution: 256x192
+max_fps:
+  - 25
+features:
+  - thermal
+field_of_use: Thermal
+boards:
+  - raspberry-pi-cm4
+  - raspberry-pi-4b
+  - raspberry-pi-3b-plus
+  - x86-pc
+notes: 256×192, 25hz, iRay sensor, Germanium lens. USB thermal camera.
+lifecycle: active
+support:
+  "2.6": supported
+docs: /hardware/cameras/special-camera
+price:
+  range: high
+sources:
+  - "website: docs/hardware/cameras.md"
+  - "website: docs/hardware/cameras/special-camera.md"
+  - "website: static/data/hardware-configurator.json"

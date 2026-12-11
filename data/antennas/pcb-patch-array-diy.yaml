@@ -1,0 +1,14 @@
+id: pcb-patch-array-diy
+name: PCB patch array
+manufacturer: diy
+type: directional
+design: PCB patch array
+band: 2.4 / 5.8
+diy: true
+docs: /hardware/antennas
+links:
+  - type: source
+    label: Kent Electronics
+    url: http://www.wa5vjb.com/products6.html
+sources:
+  - "website: docs/hardware/antennas.md"

@@ -1,0 +1,11 @@
+id: orange-pi
+name: Orange Pi
+description: CM4
+logo:
+  file: images/manufacturers/orange-pi.svg
+  alt: Orange Pi logo
+  source: OpenHD website (img/manufacturers/orangepi-mono.svg)
+  license: trademark of its owner, used to name the manufacturer
+imagewriter:
+  icon: orangepi
+  position: 50

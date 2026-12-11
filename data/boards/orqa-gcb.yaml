@@ -1,0 +1,8 @@
+id: orqa-gcb
+name: Orqa GCB
+manufacturer: orqa
+target: gcb
+platform_id: 51
+form_factor: integrated
+sources:
+  - Igor devices (igor.openhdfpv.org, 2026-12-11)

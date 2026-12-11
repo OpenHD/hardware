@@ -1,0 +1,32 @@
+id: raspberry-pi-camera-v1
+name: Raspberry Pi Camera V1 (OV5647)
+aliases:
+  - Pi Cam V1 (OV5647)
+manufacturer: raspberry-pi
+interface: csi
+type: normal
+sensor: OV5647
+max_resolution: 2592x1944
+max_fps:
+  - 30
+field_of_use: Normal
+driver: MMAL
+boards:
+  - raspberry-pi-cm4
+  - raspberry-pi-4b
+  - raspberry-pi-3b-plus
+  - raspberry-pi-zero-2
+notes: "Uses mainly raspivid, which is legacy and discontinued. Not really recommended for FPV: V1 and V2 give a poor image outdoors, and the HQ camera is much bigger and more expensive than smaller versions of it. The V1 sensor is no longer produced."
+lifecycle: legacy
+support:
+  "2.6": supported
+docs: /hardware/cameras
+links:
+  - type: docs
+    url: https://www.raspberrypi.org/documentation/hardware/camera/
+price:
+  usd: 25
+  range: low
+sources:
+  - "website: docs/hardware/cameras.md"
+  - "website: static/data/hardware-configurator.json"

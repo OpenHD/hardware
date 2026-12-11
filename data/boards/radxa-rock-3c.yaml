@@ -1,0 +1,10 @@
+id: radxa-rock-3c
+name: Radxa ROCK 3C
+manufacturer: radxa
+target: rock3c
+platform_id: 35
+soc: RK3566
+form_factor: sbc
+docs: /hardware/radxa
+sources:
+  - Igor devices (igor.openhdfpv.org, 2026-12-11)

@@ -1,0 +1,25 @@
+id: tp-link-t3u-plus
+name: TP-LINK T3U Plus
+manufacturer: tp-link
+chipset: rtl8812bu
+bands:
+  - "2.4"
+  - "5.8"
+recommended_band: "5.8"
+tx_power: 40mW
+tx_power_mw: 40
+antennas:
+  - count: 2
+    connector: u.fl
+  - count: 1
+    connector: rp-sma
+stbc_ldpc: true
+recommended_list: true
+support:
+  "2.6": supported
+docs: /hardware/wifi-adapters
+price:
+  range: low
+sources:
+  - "website: docs/hardware/wifi-adapters.md"
+  - "website: static/data/hardware-configurator.json"

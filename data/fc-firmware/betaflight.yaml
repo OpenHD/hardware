@@ -1,0 +1,12 @@
+id: betaflight
+name: Betaflight
+manufacturer: betaflight
+bidirectional_mavlink: false
+position: 40
+warnings:
+  - "No bidirectional MAVLink: settings cannot be changed via MAVLink and OpenHD-RC is not available. We recommend INAV or ArduPilot."
+support:
+  "2.6": limited
+docs: /software-setup/betaflight
+sources:
+  - "website: docs/hardware/flightControllers.md"

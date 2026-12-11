@@ -1,0 +1,11 @@
+id: uxv
+name: UXV
+description: Module-35 hardware
+logo:
+  file: images/manufacturers/uxv.svg
+  alt: UXV logo
+  source: OpenHD website (img/manufacturers/uxv-mono.svg)
+  license: trademark of its owner, used to name the manufacturer
+imagewriter:
+  icon: uxv
+  position: 70

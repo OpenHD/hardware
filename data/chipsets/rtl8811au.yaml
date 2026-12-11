@@ -1,0 +1,11 @@
+id: rtl8811au
+name: RTL8811AU
+manufacturer: realtek
+since:
+  "2.6": 2.6.3
+stbc_ldpc: false
+notes: Works without STBC/LDPC.
+support:
+  "2.6": supported
+sources:
+  - "website: docs/hardware/wifi-adapters.md"

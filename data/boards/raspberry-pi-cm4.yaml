@@ -1,0 +1,43 @@
+id: raspberry-pi-cm4
+name: Raspberry Pi Compute Module 4
+aliases:
+  - Raspberry Pi Compute Module CM4
+  - CM4
+manufacturer: raspberry-pi
+target: raspberry-cm3-4
+platform_id: 12
+form_factor: compute-module
+roles:
+  - air
+  - ground
+ranking:
+  air: 1
+  ground: 1
+interfaces:
+  - csi
+  - usb3
+  - usb2
+  - hdmi_out
+  - gpio
+  - ethernet
+encoding:
+  - h264
+decoding: hardware
+latency_tier: medium
+power:
+  voltage: 5V
+  current_max: 3A
+  idle: 2W
+notes: |-
+  As Air, dual cameras need a dt-blob.bin for your carrier board (ask in Telegram). Different carrier boards need different dt-blob.bin files; place it in the root of the SD card if it differs from the OCHIN board file.
+
+  As Ground, the carrier board needs HDMI and (multiple) USB ports.
+lifecycle: active
+support:
+  "2.6": recommended
+docs: /hardware/raspberry
+price:
+  range: medium
+sources:
+  - "website: docs/hardware/raspberry.md"
+  - "website: static/data/hardware-configurator.json"

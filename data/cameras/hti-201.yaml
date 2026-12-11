@@ -1,0 +1,37 @@
+id: hti-201
+name: Hti-201
+manufacturer: hti
+interface: usb
+type: thermal
+sensor: Raytheon
+lens: Chalcogenide
+max_resolution: 320x240
+max_fps:
+  - 9
+features:
+  - thermal
+field_of_use: Thermal
+boards:
+  - raspberry-pi-cm4
+  - raspberry-pi-4b
+  - raspberry-pi-3b-plus
+  - x86-pc
+notes: Similar to the Seek Compact Pro, essentially a clone. Awkwardly shaped housing.
+lifecycle: active
+support:
+  "2.6": supported
+docs: /hardware/cameras/special-camera
+links:
+  - type: vendor
+    url: https://hti-instrument.com/products/ht-201-mobile-phone-thermal-imager
+images:
+  - file: images/cameras/hti-201.jpg
+    alt: Hti-201 thermal camera
+    source: OpenHD website (img/assets/hti-201.jpg)
+    license: unknown – taken over from the OpenHD website, needs checking
+price:
+  range: high
+sources:
+  - "website: docs/hardware/cameras.md"
+  - "website: docs/hardware/cameras/special-camera.md"
+  - "website: static/data/hardware-configurator.json"

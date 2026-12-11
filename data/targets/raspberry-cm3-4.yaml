@@ -1,0 +1,5 @@
+id: raspberry-cm3-4
+name: Compute Module 3 / 4
+manufacturer: raspberry-pi
+position: 40
+docs: /hardware/raspberry

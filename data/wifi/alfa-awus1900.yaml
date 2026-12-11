@@ -1,0 +1,23 @@
+id: alfa-awus1900
+name: ALFA AWUS1900
+manufacturer: alfa
+chipset: rtl8814au
+bands:
+  - "2.4"
+  - "5.8"
+recommended_band: "5.8"
+tx_power: 500mW
+tx_power_mw: 500
+antennas:
+  - count: 4
+    connector: rp-sma
+stbc_ldpc: true
+recommended_list: true
+support:
+  "2.6": supported
+docs: /hardware/wifi-adapters
+price:
+  range: high
+sources:
+  - "website: docs/hardware/wifi-adapters.md"
+  - "website: static/data/hardware-configurator.json"

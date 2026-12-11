@@ -1,0 +1,15 @@
+id: uuustore-flat-panel-23
+name: Flat Panel Antenna 23dB
+manufacturer: uuustore
+type: directional
+design: flat panel
+polarization: Vertical
+band: "5.8"
+gain_dbi: 23
+docs: /hardware/antennas
+links:
+  - type: buy
+    label: 23dB Flat Panel Antenna – AliExpress
+    url: https://de.aliexpress.com/item/2020415914.html
+sources:
+  - "website: docs/hardware/antennas.md"

@@ -1,0 +1,21 @@
+id: aigital-ac1200
+name: Aigital AC1200
+manufacturer: aigital
+chipset: rtl8812bu
+bands:
+  - "5.8"
+tx_power: unknown (low power)
+antennas:
+  - count: 1
+    connector: internal
+stbc_ldpc: true
+recommended_list: true
+notes: Low power, internal antennas.
+support:
+  "2.6": supported
+docs: /hardware/wifi-adapters
+price:
+  range: low
+sources:
+  - "website: docs/hardware/wifi-adapters.md"
+  - "website: static/data/hardware-configurator.json"

@@ -1,0 +1,35 @@
+id: hti-301
+name: Hti-301
+manufacturer: hti
+summary: "High quality thermal camera: 384x288, large germanium lens, 25 Hz. Works as a regular webcam, no special driver."
+interface: usb
+type: thermal
+sensor: iRay
+lens: Germanium
+max_resolution: 384x288
+max_fps:
+  - 25
+features:
+  - thermal
+field_of_use: Thermal
+boards:
+  - raspberry-pi-cm4
+  - raspberry-pi-4b
+  - raspberry-pi-3b-plus
+  - x86-pc
+notes: More expensive, but excellent thermal performance. Buy directly from Hti Instrument on AliExpress or TaoBao.
+lifecycle: active
+support:
+  "2.6": supported
+docs: /hardware/cameras/special-camera
+images:
+  - file: images/cameras/hti-301.jpg
+    alt: Hti-301 thermal camera
+    source: OpenHD website (img/assets/hti-301.jpg)
+    license: unknown – taken over from the OpenHD website, needs checking
+price:
+  range: high
+sources:
+  - "website: docs/hardware/cameras.md"
+  - "website: docs/hardware/cameras/special-camera.md"
+  - "website: static/data/hardware-configurator.json"

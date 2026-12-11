@@ -1,0 +1,15 @@
+id: maple-planar
+name: Planar Antenna
+manufacturer: maple
+type: directional
+design: planar
+polarization: Vertical
+band: "5.8"
+gain_dbi: 17
+docs: /hardware/antennas
+links:
+  - type: buy
+    label: Planar 17dB – AliExpress
+    url: https://aliexpress.com/item/32989509234.html
+sources:
+  - "website: docs/hardware/antennas.md"

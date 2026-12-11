@@ -1,0 +1,11 @@
+id: inav
+name: INAV
+manufacturer: inav
+summary: Recommended for beginners.
+bidirectional_mavlink: true
+position: 10
+support:
+  "2.6": supported
+docs: /software-setup/inav
+sources:
+  - "website: docs/hardware/flightControllers.md"

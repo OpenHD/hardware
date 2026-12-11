@@ -1,0 +1,12 @@
+id: mateksys-f405-wte
+name: Mateksys F405-WTE
+manufacturer: mateksys
+mcu: F405
+support:
+  "2.6": recommended
+docs: /hardware/flightControllers
+links:
+  - type: vendor
+    url: http://www.mateksys.com/?portfolio=f405-wte
+sources:
+  - "website: docs/hardware/flightControllers.md"

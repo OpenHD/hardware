@@ -1,0 +1,24 @@
+id: netgear-a6100
+name: Netgear A6100
+manufacturer: netgear
+chipset: rtl8811au
+bands:
+  - "2.4"
+  - "5.8"
+recommended_band: "5.8"
+tx_power: 50mW
+tx_power_mw: 50
+antennas:
+  - count: 1
+    connector: internal
+stbc_ldpc: false
+recommended_list: false
+notes: No STBC/LDPC.
+support:
+  "2.6": limited
+docs: /hardware/wifi-adapters
+price:
+  range: low
+sources:
+  - "website: docs/hardware/wifi-adapters.md"
+  - "website: static/data/hardware-configurator.json"

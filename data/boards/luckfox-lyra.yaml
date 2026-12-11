@@ -1,0 +1,8 @@
+id: luckfox-lyra
+name: Luckfox Lyra
+manufacturer: luckfox
+target: lyra
+platform_id: 27
+form_factor: sbc
+sources:
+  - Igor devices (igor.openhdfpv.org, 2026-12-11)

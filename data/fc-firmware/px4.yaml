@@ -1,0 +1,10 @@
+id: px4
+name: PX4
+manufacturer: px4
+bidirectional_mavlink: true
+position: 30
+support:
+  "2.6": supported
+docs: /software-setup/px4
+sources:
+  - "website: docs/hardware/flightControllers.md"

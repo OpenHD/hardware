@@ -1,0 +1,36 @@
+id: flir-boson-320
+name: FLIR Boson 320
+manufacturer: flir
+interface: usb
+type: thermal
+sensor: FLIR
+lens: Germanium
+max_resolution: 320x256
+max_fps:
+  - 9
+  - 60
+features:
+  - thermal
+field_of_use: Thermal Imaging
+boards:
+  - raspberry-pi-cm4
+  - raspberry-pi-4b
+  - raspberry-pi-3b-plus
+  - radxa-rock-5b
+  - x86-pc
+notes: 320x256 thermal core, 60 Hz. Expensive, germanium lens. Made for integration into larger camera systems or drones and needs a matching connection board. Export controlled because of the high frame rate.
+lifecycle: active
+support:
+  "2.6": supported
+docs: /hardware/cameras
+images:
+  - file: images/cameras/flir-boson-320.jpg
+    alt: FLIR Boson 320 thermal core
+    source: OpenHD website (img/assets/flir-boson-320.jpg)
+    license: unknown – taken over from the OpenHD website, needs checking
+price:
+  range: very_high
+sources:
+  - "website: docs/hardware/cameras.md"
+  - "website: docs/hardware/cameras/special-camera.md"
+  - "website: static/data/hardware-configurator.json"

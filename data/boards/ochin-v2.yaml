@@ -1,0 +1,10 @@
+id: ochin-v2
+name: OCHIN carrier V2 with Radxa CM3
+manufacturer: radxa
+target: ochin-v2
+platform_id: 38
+form_factor: carrier
+docs: /hardware/ochinv2
+sources:
+  - Igor devices (igor.openhdfpv.org, 2026-12-11)
+  - "website: docs/hardware/ochinv2.md"

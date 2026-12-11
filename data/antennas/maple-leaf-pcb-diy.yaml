@@ -1,0 +1,13 @@
+id: maple-leaf-pcb-diy
+name: PCB Maple leaf
+manufacturer: diy
+summary: OpenHD maple leaf PCB, 3 dB.
+type: omni
+design: PCB
+polarization: Vertical
+band: 5.2-5.3
+gain_dbi: 3
+diy: true
+docs: /hardware/antennas
+sources:
+  - "website: docs/hardware/antennas.md"

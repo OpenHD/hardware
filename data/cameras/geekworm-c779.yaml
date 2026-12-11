@@ -1,0 +1,31 @@
+id: geekworm-c779
+name: Geekworm C779
+aliases:
+  - Geekworn C779
+manufacturer: geekworm
+interface: hdmi
+type: hdmi-adapter
+max_resolution: 1920x1080
+max_fps:
+  - 30
+csi_lanes: 2
+features:
+  - hdmi_input
+field_of_use: HDMI Source Capture
+boards:
+  - raspberry-pi-cm4
+  - raspberry-pi-4b
+  - raspberry-pi-3b-plus
+notes: 2 CSI lanes, up to 1080p@30fps. HDMI to CSI adapter.
+lifecycle: active
+support:
+  "2.6": supported
+docs: /hardware/cameras/hdmi-cameras-rpi
+links:
+  - type: buy
+    url: https://geekworm.com/products/raspberry-pi-hdmi-to-csi-2-adapter-board-with-15-pin-ffc-cable
+price:
+  range: medium
+sources:
+  - "website: docs/hardware/cameras.md"
+  - "website: static/data/hardware-configurator.json"

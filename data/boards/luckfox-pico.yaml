@@ -1,0 +1,9 @@
+id: luckfox-pico
+name: Luckfox Pico
+manufacturer: luckfox
+target: pico
+platform_id: 25
+soc: RV1103 / RV1106
+form_factor: sbc
+sources:
+  - Igor devices (igor.openhdfpv.org, 2026-12-11)

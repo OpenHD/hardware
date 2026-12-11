@@ -1,0 +1,13 @@
+id: raspberry-pi-cm1
+name: Raspberry Pi Compute Module 1
+aliases:
+  - Raspberry Pi CM1
+manufacturer: raspberry-pi
+form_factor: compute-module
+notes: "No longer supported: newer OpenHD features need more performance."
+lifecycle: discontinued
+support:
+  "2.6": unsupported
+docs: /hardware/discontinued
+sources:
+  - "website: docs/hardware/discontinued.md"

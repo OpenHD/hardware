@@ -1,0 +1,11 @@
+id: orqa
+name: Orqa
+description: GCB hardware
+logo:
+  file: images/manufacturers/orqa.svg
+  alt: Orqa logo
+  source: OpenHD website (img/manufacturers/orqa-mono.svg)
+  license: trademark of its owner, used to name the manufacturer
+imagewriter:
+  icon: orqa
+  position: 60

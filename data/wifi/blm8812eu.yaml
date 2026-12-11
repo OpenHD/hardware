@@ -1,0 +1,33 @@
+id: blm8812eu
+name: BLM8812EU
+manufacturer: generic
+summary: The most recent WiFi chip and one of the most potent ones, with one of the best cost/performance ratios.
+chipset: rtl8812eu
+bands:
+  - "5.8"
+tx_power: +800mW
+tx_power_mw: 800
+antennas:
+  - count: 2
+    connector: u.fl
+stbc_ldpc: true
+recommended_list: true
+notes: Most recent and potent chip. Best cost/performance. No FCC/CE certification - use at own risk.
+warnings:
+  - "No FCC or CE certification: buying or using it in the EU is your own responsibility."
+support:
+  "2.6": recommended
+docs: /hardware/wifi-adapters
+links:
+  - type: buy
+    url: https://es.aliexpress.com/item/1005007386940533.html
+images:
+  - file: images/wifi/blm8812eu.jpg
+    alt: BLM8812EU WiFi module
+    source: OpenHD website (img/assets/EU_chip.jpg)
+    license: unknown – taken over from the OpenHD website, needs checking
+price:
+  range: low
+sources:
+  - "website: docs/hardware/wifi-adapters.md"
+  - "website: static/data/hardware-configurator.json"

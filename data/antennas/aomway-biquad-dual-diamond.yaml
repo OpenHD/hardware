@@ -1,0 +1,14 @@
+id: aomway-biquad-dual-diamond
+name: Biquad Dual Diamond
+manufacturer: aomway
+type: directional
+design: biquad
+polarization: Vertical
+band: "5.8"
+docs: /hardware/antennas
+links:
+  - type: buy
+    label: Biquad Dual Diamond – GetFPV
+    url: https://www.getfpv.com/aomway-biquad-sma-5-8ghz-dual-diamond-directional-antenna.html
+sources:
+  - "website: docs/hardware/antennas.md"

@@ -1,0 +1,12 @@
+id: ardupilot
+name: ArduPilot
+manufacturer: ardupilot
+summary: For experienced users; setup is more complex.
+bidirectional_mavlink: true
+position: 20
+notes: "Not all flight controllers run ArduPilot; some use proprietary firmware like KISS, which is not supported. Recommended MCUs: F405, F745, H743."
+support:
+  "2.6": supported
+docs: /software-setup/ardupilot
+sources:
+  - "website: docs/hardware/flightControllers.md"

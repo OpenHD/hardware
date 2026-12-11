@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openhd.github.io/hardware/schema/board.schema.json",
+  "title": "Board (SBC, compute module, carrier, PC)",
+  "type": "object",
+  "allOf": [{ "$ref": "common.schema.json#/$defs/base" }],
+  "unevaluatedProperties": false,
+  "required": ["manufacturer"],
+  "properties": {
+    "target": { "$ref": "common.schema.json#/$defs/id", "description": "Image target to flash (data/targets)" },
+    "platform_id": { "type": "integer", "description": "X_PLATFORM_TYPE_* in OpenHD/ohd_common/inc/openhd_platform.h; diagnostics report it" },
+    "soc": { "type": "string" },
+    "form_factor": { "enum": ["sbc", "compute-module", "carrier", "integrated", "pc"] },
+    "roles": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/role" }, "uniqueItems": true },
+    "ranking": { "type": "object", "additionalProperties": false, "description": "Order in the recommendation lists, 1 = best",
+      "properties": { "air": { "type": "integer", "minimum": 1 }, "ground": { "type": "integer", "minimum": 1 } } },
+    "interfaces": { "type": "array", "uniqueItems": true, "items": { "enum": ["csi", "usb2", "usb3", "hdmi_out", "hdmi_in", "gpio", "ethernet", "emmc", "sd"] } },
+    "encoding": { "type": "array", "uniqueItems": true, "items": { "enum": ["h264", "h265", "mjpeg"] } },
+    "decoding": { "enum": ["hardware", "partial", "software_only"] },
+    "latency_tier": { "enum": ["ultra_low", "low", "medium", "high"] },
+    "power": { "type": "object", "additionalProperties": false, "properties": {
+      "voltage": { "type": "string" }, "current_max": { "type": "string" }, "idle": { "type": "string" } } }
+  }
+}

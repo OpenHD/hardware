@@ -1,0 +1,24 @@
+id: alfa-awus036ach
+name: ALFA AWUS036ACH
+manufacturer: alfa
+chipset: rtl8812au
+bands:
+  - "2.4"
+  - "5.8"
+recommended_band: "5.8"
+tx_power: 500mW
+tx_power_mw: 500
+antennas:
+  - count: 2
+    connector: rp-sma
+stbc_ldpc: true
+recommended_list: true
+notes: We recommend using this in 5.8GHz mode.
+support:
+  "2.6": recommended
+docs: /hardware/wifi-adapters
+price:
+  range: medium
+sources:
+  - "website: docs/hardware/wifi-adapters.md"
+  - "website: static/data/hardware-configurator.json"

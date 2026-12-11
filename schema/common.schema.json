@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openhd.github.io/hardware/schema/common.schema.json",
+  "title": "Shared parts of every entry",
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64,
+      "description": "Lowercase letters, digits and dashes. Equals the file name. Never changes once published: other repos refer to it." },
+    "line": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+$", "description": "An OpenHD release line, e.g. 2.6 (Evo) or 3.0 (Albatross)" },
+    "status": { "enum": ["recommended", "supported", "experimental", "limited", "unsupported"],
+      "description": "recommended: our first choice. supported: works. experimental: being worked on. limited: works with real restrictions (see notes). unsupported: does not work in this line." },
+    "support": { "type": "object", "propertyNames": { "$ref": "#/$defs/line" },
+      "additionalProperties": { "$ref": "#/$defs/status" },
+      "description": "Status per release line. A missing line means: not known." },
+    "lifecycle": { "enum": ["active", "legacy", "discontinued"], "default": "active",
+      "description": "active: on sale and maintained. legacy: still works, not for new builds. discontinued: no longer supported by OpenHD." },
+    "role": { "enum": ["air", "ground"] },
+    "link": { "type": "object", "required": ["url"], "additionalProperties": false, "properties": {
+      "type": { "enum": ["buy", "vendor", "docs", "fcc", "datasheet", "source", "other"], "default": "other" },
+      "label": { "type": "string" },
+      "url": { "type": "string", "format": "uri" } } },
+    "image": { "type": "object", "required": ["file", "alt", "source"], "additionalProperties": false, "properties": {
+      "file": { "type": "string", "pattern": "^images/[a-z0-9-]+/[A-Za-z0-9._-]+\\.(jpg|jpeg|png|webp|svg)$", "description": "Path in this repository" },
+      "alt": { "type": "string", "minLength": 3 },
+      "source": { "type": "string", "description": "Where the picture comes from (e.g. OpenHD website, own photo, vendor press kit)" },
+      "license": { "type": "string", "description": "SPDX id or a short statement, e.g. CC-BY-4.0 or 'vendor press image'" },
+      "author": { "type": "string" } } },
+    "docs": { "type": "string", "pattern": "^/", "description": "Path of the guide below the docs root of the website, e.g. /hardware/raspberry. The website resolves it per docs version." },
+    "price": { "type": "object", "additionalProperties": false, "properties": {
+      "usd": { "type": "number", "minimum": 0 },
+      "range": { "enum": ["very_low", "low", "medium", "high", "very_high", "varies"] },
+      "checked": { "type": "string", "format": "date", "description": "When the price was last checked" } } },
+    "base": {
+      "type": "object",
+      "required": ["id", "name"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "aliases": { "type": "array", "items": { "type": "string" }, "uniqueItems": true, "description": "Other names people use; helps search and the import of old tables" },
+        "manufacturer": { "$ref": "#/$defs/id", "description": "id of a file in data/manufacturers" },
+        "summary": { "type": "string", "maxLength": 300, "description": "One or two sentences for cards" },
+        "notes": { "type": "string", "description": "Markdown. Caveats, setup hints." },
+        "warnings": { "type": "array", "items": { "type": "string" }, "description": "Short warnings shown prominently" },
+        "lifecycle": { "$ref": "#/$defs/lifecycle" },
+        "support": { "$ref": "#/$defs/support" },
+        "docs": { "$ref": "#/$defs/docs" },
+        "links": { "type": "array", "items": { "$ref": "#/$defs/link" } },
+        "images": { "type": "array", "items": { "$ref": "#/$defs/image" } },
+        "price": { "$ref": "#/$defs/price" },
+        "tags": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "verified": { "type": "boolean", "default": false,
+          "description": "true once a maintainer has checked every value. Imported entries start as false; the website may hide unverified prices and numbers." },
+        "sources": { "type": "array", "items": { "type": "string" }, "description": "Where the data came from (pages, PRs, tests)" }
+      }
+    }
+  }
+}

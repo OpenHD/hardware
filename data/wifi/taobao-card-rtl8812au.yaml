@@ -1,0 +1,37 @@
+id: taobao-card-rtl8812au
+name: Taobao Card (RTL8812AU)
+aliases:
+  - Taobao Card
+  - Taobao Card RTL8812AU
+  - '"Taobao Card"'
+manufacturer: generic
+summary: Generic RTL8812AU card sold on Taobao. Widely used and known to work well.
+chipset: rtl8812au
+bands:
+  - "2.4"
+  - "5.8"
+recommended_band: "5.8"
+tx_power: 500mW
+tx_power_mw: 500
+antennas:
+  - count: 2
+    connector: u.fl
+stbc_ldpc: true
+recommended_list: true
+notes: Tends to get hot. Reported output 500mW. Needs soldered wiring, or the USB connection may drop before or even during flight.
+support:
+  "2.6": supported
+docs: /hardware/wifi-adapters
+links:
+  - type: buy
+    url: https://a.aliexpress.com/_rIjofM
+images:
+  - file: images/wifi/taobao-card-rtl8812au.jpg
+    alt: Taobao RTL8812AU card
+    source: OpenHD website (img/assets/taobaocard.jpg)
+    license: unknown – taken over from the OpenHD website, needs checking
+price:
+  range: low
+sources:
+  - "website: docs/hardware/wifi-adapters.md"
+  - "website: static/data/hardware-configurator.json"

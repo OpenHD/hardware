@@ -1,0 +1,14 @@
+id: interline-panel-23
+name: Panel IP-G23-F5258-HV
+manufacturer: interline
+type: directional
+design: panel
+polarization: Vertical
+band: "5.8"
+gain_dbi: 23
+docs: /hardware/antennas
+links:
+  - type: vendor
+    url: https://interline.pl/antennas/PANEL-23-5.2-5.8GHz
+sources:
+  - "website: docs/hardware/antennas.md"

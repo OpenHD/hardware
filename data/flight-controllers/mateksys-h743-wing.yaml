@@ -1,0 +1,12 @@
+id: mateksys-h743-wing
+name: Mateksys H743-Wing
+manufacturer: mateksys
+mcu: H743
+support:
+  "2.6": recommended
+docs: /hardware/flightControllers
+links:
+  - type: vendor
+    url: http://www.mateksys.com/?portfolio=h743-wing-v2
+sources:
+  - "website: docs/hardware/flightControllers.md"

@@ -1,0 +1,36 @@
+id: raspberry-pi-3b
+name: Raspberry Pi 3B
+manufacturer: raspberry-pi
+target: raspberry-pi-2-4
+platform_id: 10
+form_factor: sbc
+roles:
+  - air
+  - ground
+ranking:
+  air: 4
+  ground: 4
+interfaces:
+  - csi
+  - usb2
+  - hdmi_out
+  - gpio
+  - ethernet
+encoding:
+  - h264
+decoding: hardware
+latency_tier: medium
+power:
+  voltage: 5V
+  current_max: 2.5A
+  idle: 2.5W
+notes: Older model with USB2 only. Still functional for basic OpenHD setups.
+lifecycle: active
+support:
+  "2.6": supported
+docs: /hardware/raspberry
+price:
+  range: low
+sources:
+  - "website: docs/hardware/raspberry.md"
+  - "website: static/data/hardware-configurator.json"

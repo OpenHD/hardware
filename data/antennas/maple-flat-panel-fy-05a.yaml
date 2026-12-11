@@ -1,0 +1,15 @@
+id: maple-flat-panel-fy-05a
+name: Flat Panel FY-05A
+manufacturer: maple
+type: directional
+design: flat panel
+polarization: Vertical
+band: "5.8"
+gain_dbi: 14
+docs: /hardware/antennas
+links:
+  - type: buy
+    label: Maple leaf 14dB
+    url: https://aliexpress.com/item/1005002007469173.html
+sources:
+  - "website: docs/hardware/antennas.md"

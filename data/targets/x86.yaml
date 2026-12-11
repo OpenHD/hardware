@@ -1,0 +1,5 @@
+id: x86
+name: Intel / AMD systems
+manufacturer: x86
+position: 240
+docs: /hardware/X86

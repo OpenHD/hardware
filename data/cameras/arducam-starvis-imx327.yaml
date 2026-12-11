@@ -1,0 +1,33 @@
+id: arducam-starvis-imx327
+name: Arducam STARVIS IMX327
+manufacturer: arducam
+interface: csi
+type: low-light
+sensor: IMX327
+max_resolution: 1920x1080
+max_fps:
+  - 60
+csi_lanes: 2
+features:
+  - low_light
+  - starvis
+  - ir_cut
+field_of_use: Low Light
+boards:
+  - raspberry-pi-cm4
+  - raspberry-pi-4b
+  - raspberry-pi-3b-plus
+notes: libcamera_imx327 support. Excellent low-light performance.
+lifecycle: active
+support:
+  "2.6": supported
+docs: /hardware/cameras
+links:
+  - type: buy
+    url: https://www.uctronics.com/presale-arducam-2mp-ultra-low-light-starvis-imx327-motorized-ir-cut-camera-for-raspberry-pi.html
+price:
+  usd: 30
+  range: medium
+sources:
+  - "website: docs/hardware/cameras.md"
+  - "website: static/data/hardware-configurator.json"

@@ -1,0 +1,32 @@
+id: raspberry-pi-3a
+name: Raspberry Pi 3A
+manufacturer: raspberry-pi
+target: raspberry-pi-2-4
+platform_id: 10
+form_factor: sbc
+roles:
+  - air
+ranking:
+  air: 6
+interfaces:
+  - csi
+  - usb2
+  - hdmi_out
+  - gpio
+encoding:
+  - h264
+decoding: hardware
+latency_tier: medium
+power:
+  voltage: 5V
+  current_max: 2.5A
+  idle: 2W
+lifecycle: active
+support:
+  "2.6": supported
+docs: /hardware/raspberry
+price:
+  range: low
+sources:
+  - "website: docs/hardware/raspberry.md"
+  - "website: static/data/hardware-configurator.json"

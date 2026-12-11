@@ -1,0 +1,30 @@
+id: arducam-imx708-b0310
+name: Arducam IMX708 B0310 (Radxa)
+manufacturer: arducam
+interface: csi
+type: normal
+sensor: IMX708
+max_resolution: 4608x2592
+max_fps:
+  - 30
+csi_lanes: 2
+features:
+  - hdr
+field_of_use: Highest Quality
+boards:
+  - radxa-rock-5b
+  - radxa-rock-5a
+part_number: B0310
+notes: Marked as recommended for Radxa, but noted that no compatible adapter appears to be available for the ROCK 5 yet. OpenHD does not support autofocus cameras; check that this is a fixed-focus variant.
+lifecycle: active
+support:
+  "2.6": recommended
+docs: /hardware/cameras/radxa-cameras
+links:
+  - type: vendor
+    url: https://www.arducam.com/
+price:
+  range: medium
+sources:
+  - "website: docs/hardware/cameras/radxa-cameras.md"
+  - "website: static/data/hardware-configurator.json"

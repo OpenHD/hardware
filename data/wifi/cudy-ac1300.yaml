@@ -1,0 +1,21 @@
+id: cudy-ac1300
+name: Cudy AC 1300
+manufacturer: cudy
+chipset: rtl8812bu
+bands:
+  - "5.8"
+tx_power: <50mW
+antennas:
+  - count: 1
+    connector: internal
+stbc_ldpc: true
+recommended_list: true
+notes: Low power, internal antennas only.
+support:
+  "2.6": supported
+docs: /hardware/wifi-adapters
+price:
+  range: low
+sources:
+  - "website: docs/hardware/wifi-adapters.md"
+  - "website: static/data/hardware-configurator.json"

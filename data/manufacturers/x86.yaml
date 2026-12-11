@@ -1,0 +1,11 @@
+id: x86
+name: x86 / PC
+description: Intel and AMD systems
+logo:
+  file: images/manufacturers/x86.svg
+  alt: x86 / PC logo
+  source: OpenHD website (img/manufacturers/x86-mono.svg)
+  license: trademark of its owner, used to name the manufacturer
+imagewriter:
+  icon: x86
+  position: 80

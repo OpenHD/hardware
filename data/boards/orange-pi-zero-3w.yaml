@@ -1,0 +1,7 @@
+id: orange-pi-zero-3w
+name: Orange Pi Zero 3W
+manufacturer: orange-pi
+target: orange-pi-zero-3w
+form_factor: sbc
+sources:
+  - Igor devices (igor.openhdfpv.org, 2026-12-11)

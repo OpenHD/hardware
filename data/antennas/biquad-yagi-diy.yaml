@@ -1,0 +1,17 @@
+id: biquad-yagi-diy
+name: Biquad Yagi Antenna
+manufacturer: diy
+type: directional
+design: biquad yagi
+band: "2.4"
+diy: true
+docs: /hardware/antennas
+links:
+  - type: source
+    label: Thingiverse
+    url: https://www.thingiverse.com/thing:1720696
+  - type: other
+    label: Biquad antenna calculator
+    url: https://www.changpuak.ch/electronics/bi_quad_antenna_designer.php
+sources:
+  - "website: docs/hardware/antennas.md"

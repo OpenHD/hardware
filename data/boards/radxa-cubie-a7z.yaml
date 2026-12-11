@@ -1,0 +1,9 @@
+id: radxa-cubie-a7z
+name: Radxa Cubie A7Z
+manufacturer: radxa
+target: cubie-a7
+platform_id: 32
+soc: Allwinner A733
+form_factor: sbc
+sources:
+  - Igor devices (igor.openhdfpv.org, 2026-12-11)

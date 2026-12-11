@@ -1,0 +1,33 @@
+id: arducam-imx462-pivariety
+name: Arducam IMX462 (Pivariety)
+aliases:
+  - IMX462
+manufacturer: arducam
+interface: csi
+type: low-light
+sensor: IMX462
+max_resolution: 1920x1080
+max_fps:
+  - 60
+features:
+  - low_light
+  - starvis
+field_of_use: Low Light
+boards:
+  - raspberry-pi-cm4
+  - raspberry-pi-4b
+  - raspberry-pi-3b-plus
+  - raspberry-pi-zero-2
+notes: Pivariety module with ISP and GStreamer plugin. The camera table lists "2" as its overlay; needs checking.
+lifecycle: active
+support:
+  "2.6": recommended
+docs: /hardware/cameras
+links:
+  - type: buy
+    url: https://www.uctronics.com/arducam-for-raspberry-pi-ultra-low-light-camera-1080p-hd-wide-angle-pivariety-camera-module-based-on-1-2-7inch-2mp-starvis-sensor-imx462-compatible-with-raspberry-pi-isp-and-gstreamer-plugin.html
+price:
+  usd: 60
+  range: medium
+sources:
+  - "website: docs/hardware/cameras.md"

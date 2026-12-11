@@ -1,0 +1,39 @@
+id: arducam-skyvision-pro-imx519
+name: Arducam SkyVision Pro (IMX519)
+aliases:
+  - SkyVision Pro
+  - IMX519
+manufacturer: arducam
+interface: csi
+type: normal
+sensor: IMX519
+max_resolution: 4656x3496
+max_fps:
+  - 30
+features:
+  - high_quality
+  - wide_angle
+field_of_use: High Quality
+driver: libcamera_imx519
+boards:
+  - raspberry-pi-cm4
+  - raspberry-pi-4b
+  - raspberry-pi-3b-plus
+  - raspberry-pi-zero-2
+lifecycle: active
+support:
+  "2.6": recommended
+docs: /hardware/cameras
+links:
+  - type: buy
+    url: https://www.arducam.com/product/16mp-imx519-camera-module-with-m12-lens-wide-angle-color-rolling-shutter-for-raspberry-pi-and-openhd/
+  - type: vendor
+    url: https://www.arducam.com/openhd/
+price:
+  usd: 37
+  range: medium
+tags:
+  - top-pick
+sources:
+  - "website: docs/hardware/cameras.md"
+  - "website: static/data/hardware-configurator.json"

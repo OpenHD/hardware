@@ -1,0 +1,11 @@
+id: radxa
+name: Radxa
+description: ROCK 3, ROCK 5, CM3, Cubie A7 and ZERO 3W
+logo:
+  file: images/manufacturers/radxa.svg
+  alt: Radxa logo
+  source: OpenHD website (img/manufacturers/radxa-mono.svg)
+  license: trademark of its owner, used to name the manufacturer
+imagewriter:
+  icon: radxa
+  position: 30

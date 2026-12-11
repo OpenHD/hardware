@@ -1,0 +1,5 @@
+id: jetson
+name: NVIDIA Jetson
+manufacturer: other
+position: 250
+docs: /hardware/jetson

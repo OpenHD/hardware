@@ -1,0 +1,33 @@
+id: raspberry-pi-2b-v1-2
+name: Raspberry Pi 2B v1.2
+manufacturer: raspberry-pi
+target: raspberry-pi-2-4
+platform_id: 10
+form_factor: sbc
+roles:
+  - air
+ranking:
+  air: 8
+interfaces:
+  - csi
+  - usb2
+  - hdmi_out
+  - gpio
+encoding:
+  - h264
+decoding: software_only
+latency_tier: high
+power:
+  voltage: 5V
+  current_max: 2A
+  idle: 2W
+notes: Older hardware with limited performance. Not recommended for new installations.
+lifecycle: legacy
+support:
+  "2.6": supported
+docs: /hardware/raspberry
+price:
+  range: low
+sources:
+  - "website: docs/hardware/raspberry.md"
+  - "website: static/data/hardware-configurator.json"

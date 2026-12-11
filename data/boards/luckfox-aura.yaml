@@ -1,0 +1,9 @@
+id: luckfox-aura
+name: Luckfox Aura
+manufacturer: luckfox
+target: aura
+platform_id: 29
+soc: RV1126B
+form_factor: sbc
+sources:
+  - Igor devices (igor.openhdfpv.org, 2026-12-11)

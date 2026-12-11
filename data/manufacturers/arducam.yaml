@@ -1,0 +1,8 @@
+id: arducam
+name: Arducam
+website: https://www.arducam.com/
+logo:
+  file: images/manufacturers/arducam.png
+  alt: Arducam logo
+  source: OpenHD website, sponsor logos (img/arducam.png)
+  license: trademark of its owner, used to name the manufacturer

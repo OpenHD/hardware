@@ -1,0 +1,31 @@
+id: raspberry-pi-zero-2
+name: Raspberry Pi Zero 2 W
+aliases:
+  - Raspberry Pi Zero 2
+manufacturer: raspberry-pi
+summary: The most widely used and cost-effective Air board.
+target: raspberry-pi-2-4
+platform_id: 10
+form_factor: sbc
+roles:
+  - air
+ranking:
+  air: 10
+interfaces:
+  - csi
+  - usb2
+  - hdmi_out
+  - gpio
+encoding:
+  - h264
+decoding: software_only
+latency_tier: high
+lifecycle: active
+support:
+  "2.6": supported
+docs: /hardware/raspberry
+price:
+  range: very_low
+sources:
+  - "website: docs/hardware/raspberry.md"
+  - "website: static/data/hardware-configurator.json"

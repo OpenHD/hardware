@@ -1,0 +1,24 @@
+id: radxa-imx415
+name: Radxa IMX415
+manufacturer: radxa
+interface: csi
+type: normal
+sensor: IMX415
+max_resolution: 3864x2192
+max_fps:
+  - 30
+field_of_use: Normal
+boards:
+  - radxa-rock-5b
+  - radxa-rock-5a
+notes: May not meet OpenHD requirements. Initial pipeline included but may not work well.
+lifecycle: active
+support:
+  "2.6": limited
+docs: /hardware/cameras/radxa-cameras
+price:
+  range: medium
+sources:
+  - "website: docs/hardware/cameras/radxa-cameras.md"
+  - "website: docs/hardware/radxa.md"
+  - "website: static/data/hardware-configurator.json"

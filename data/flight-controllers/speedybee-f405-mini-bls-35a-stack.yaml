@@ -1,0 +1,12 @@
+id: speedybee-f405-mini-bls-35a-stack
+name: SpeedyBee F405 Mini BLS 35A 20x20 Stack
+manufacturer: speedybee
+mcu: F405
+support:
+  "2.6": recommended
+docs: /hardware/flightControllers
+links:
+  - type: vendor
+    url: https://www.speedybee.com/speedybee-f405-mini-bls-35a-20x20-stack/
+sources:
+  - "website: docs/hardware/flightControllers.md"

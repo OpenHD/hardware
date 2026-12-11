@@ -1,0 +1,10 @@
+id: rtl8812au
+name: RTL8812AU
+manufacturer: realtek
+since:
+  "2.6": 2.6.3
+stbc_ldpc: true
+support:
+  "2.6": supported
+sources:
+  - "website: docs/hardware/wifi-adapters.md"

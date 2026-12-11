@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openhd.github.io/hardware/schema/target.schema.json",
+  "title": "Image target",
+  "description": "One image file that OpenHD builds, e.g. raspberry-pi-2-4. In Igor this is a device. One target often serves several boards.",
+  "type": "object",
+  "required": ["id", "name", "manufacturer", "position"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id", "description": "Igor slug. CI, Igor and the ImageWriter use it; never rename." },
+    "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "manufacturer": { "$ref": "common.schema.json#/$defs/id" },
+    "description": { "type": "string", "maxLength": 255 },
+    "icon": { "type": "string", "maxLength": 255 },
+    "position": { "type": "integer", "description": "Order in the ImageWriter and on the downloads page" },
+    "archived": { "type": "boolean", "default": false, "description": "No new images. Igor keeps the device so old releases stay downloadable." },
+    "docs": { "$ref": "common.schema.json#/$defs/docs" }
+  }
+}

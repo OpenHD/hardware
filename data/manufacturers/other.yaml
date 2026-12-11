@@ -1,0 +1,10 @@
+id: other
+name: Other Hardware
+logo:
+  file: images/manufacturers/other.svg
+  alt: Other Hardware logo
+  source: OpenHD website (img/manufacturers/more-mono.svg)
+  license: trademark of its owner, used to name the manufacturer
+imagewriter:
+  icon: more
+  position: 900

@@ -1,0 +1,11 @@
+id: openhd
+name: OpenHD Hardware
+description: X20 and X21
+logo:
+  file: images/manufacturers/openhd.svg
+  alt: OpenHD Hardware logo
+  source: OpenHD website (img/manufacturers/openhd-mono.svg)
+  license: trademark of its owner, used to name the manufacturer
+imagewriter:
+  icon: openhd
+  position: 10

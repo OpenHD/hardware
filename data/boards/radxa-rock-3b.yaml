@@ -6,5 +6,11 @@ platform_id: 34
 soc: RK3568
 form_factor: sbc
 docs: /hardware/radxa
+images:
+  - file: images/boards/radxa-rock-3b.webp
+    alt: "Radxa ROCK 3B"
+    source: "Radxa documentation (github.com/radxa-docs/docs, static/home/product-pictures/rock3b.webp)"
+    license: "CC-BY-4.0"
+    author: "Radxa Computer (Shenzhen) Co., Ltd."
 sources:
   - Igor devices (igor.openhdfpv.org, 2026-12-11)

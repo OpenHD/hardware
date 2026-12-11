@@ -36,6 +36,12 @@ lifecycle: active
 support:
   "2.6": recommended
 docs: /hardware/raspberry
+images:
+  - file: images/boards/raspberry-pi-cm4.webp
+    alt: "Raspberry Pi Compute Module 4"
+    source: "Raspberry Pi documentation (github.com/raspberrypi/documentation, documentation/asciidoc/computers/raspberry-pi/images/compute-module-4.jpg)"
+    license: "CC-BY-SA-4.0"
+    author: "Raspberry Pi Ltd"
 price:
   range: medium
 sources:

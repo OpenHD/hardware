@@ -12,9 +12,27 @@
 //   "2.6.2": unsupported      # everything in 2.6 except 2.6.2
 import semver from 'semver';
 
-// intersects() is left without includePrerelease: with it, it reports adjacent ranges as overlapping
 const OPT = { includePrerelease: true };
 const LINE = /^\d+\.\d+$/;
+
+/** The smallest version above v (no version lies between them). */
+const justAbove = (v) => (v.prerelease.length ? `${v.version}.0` : `${v.major}.${v.minor}.${v.patch + 1}-0`);
+
+/**
+ * Versions that represent every piece of the given ranges: membership only changes at
+ * a bound, so each bound and the version just above it are enough. Comparing ranges
+ * on these versions uses exactly the matching rules of statusAt (pre-releases included).
+ */
+function probes(ranges) {
+  const out = new Set(['0.0.0-0']);
+  for (const r of ranges) for (const set of new semver.Range(r, OPT).set) for (const c of set) {
+    if (c.semver.version) { out.add(c.semver.version); out.add(justAbove(c.semver)); }
+  }
+  return [...out];
+}
+const sat = (v, r) => semver.satisfies(v, r, OPT);
+const overlaps = (a, b) => probes([a, b]).some((v) => sat(v, a) && sat(v, b));
+const inside = (a, b) => probes([a, b]).every((v) => !sat(v, a) || sat(v, b));
 
 /** Problems with one support map, as strings. */
 export function checkSupport(support = {}) {
@@ -25,8 +43,8 @@ export function checkSupport(support = {}) {
   for (let i = 0; i < valid.length; i++) {
     for (let j = i + 1; j < valid.length; j++) {
       const [a, b] = [valid[i], valid[j]];
-      if (!semver.intersects(a, b)) continue;
-      const ab = semver.subset(a, b, OPT), ba = semver.subset(b, a, OPT);
+      if (!overlaps(a, b)) continue;
+      const ab = inside(a, b), ba = inside(b, a);
       if (ab && ba) errors.push(`support: "${a}" and "${b}" mean the same versions`);
       else if (!ab && !ba) errors.push(`support: "${a}" and "${b}" overlap; one must lie inside the other`);
     }
@@ -37,7 +55,7 @@ export function checkSupport(support = {}) {
 /** Status of one release (e.g. "2.6.3"), or undefined if unknown. The narrowest matching key wins. */
 export function statusAt(support = {}, version) {
   const hits = Object.keys(support).filter((k) => semver.satisfies(version, k, OPT));
-  const narrowest = hits.find((k) => hits.every((o) => semver.subset(k, o, OPT)));
+  const narrowest = hits.find((k) => hits.every((o) => inside(k, o)));
   return narrowest === undefined ? undefined : support[narrowest];
 }
 
@@ -56,9 +74,6 @@ export function linesIn(ranges) {
   }
   return [...set].sort((a, b) => semver.compare(`${a}.0`, `${b}.0`));
 }
-
-/** The smallest version above v (no version lies between them). */
-const justAbove = (v) => (v.prerelease.length ? `${v.version}.0` : `${v.major}.${v.minor}.${v.patch + 1}-0`);
 
 /**
  * One status per release line, for tables: the status of the newest version of the

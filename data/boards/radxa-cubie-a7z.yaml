@@ -8,8 +8,8 @@ form_factor: sbc
 images:
   - file: images/boards/radxa-cubie-a7z.webp
     alt: "Radxa Cubie A7Z"
-    source: "Radxa documentation (github.com/radxa-docs/docs, static/home/product-pictures/a7z.webp); resized and converted to WebP"
-    license: "CC-BY-4.0"
+    source: "Radxa documentation (github.com/radxa-docs/docs, static/home/product-pictures/a7z.webp); resized and converted to WebP; license https://creativecommons.org/licenses/by/4.0/, notice https://docs.radxa.com/en/license"
+    license: CC-BY-4.0
     author: "Radxa Computer (Shenzhen) Co., Ltd."
 sources:
   - Igor devices (igor.openhdfpv.org, 2026-12-11)

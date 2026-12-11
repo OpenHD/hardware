@@ -51,9 +51,9 @@ One file per entry. The file name is the `id`.
     "2.6": supported           # the whole 2.6 line ...
     "2.6.2": unsupported       # ... except 2.6.2 (the narrower key wins)
     ">=3.0.0-rc1 <3.0.2": experimental   # lower end included, upper end excluded
-    "3.0.2 - 3.0.5": supported           # both ends included
+    ">=3.0.2 <=3.0.5": supported         # both ends included
   ```
-  Ranges may overlap only if one lies completely inside the other. In `hardware.json`, `support` holds one status per line (the status of the newest version of the line that a key covers; for entries that only name whole lines nothing changes) so tables stay simple, and `support_ranges` keeps the ranges as written. `lines` lists the release lines.
+  Ranges may overlap only if one lies completely inside the other. Pre-releases count: `"2.6"`, `"2.6.x"` and hyphen ranges like `"3.0.2 - 3.0.5"` include the release candidates of their lower end (3.0.2-rc1), `">=3.0.2"` does not. In `hardware.json`, `support` holds one status per line (the status of the newest version of the line that a key covers; for entries that only name whole lines nothing changes) so tables stay simple, and `support_ranges` keeps the ranges as written. `lines` lists the release lines.
 - `lifecycle`: `active`, `legacy` (works, not for new builds) or `discontinued` (OpenHD dropped it).
 - `docs`: path of the matching guide below the docs root of the website, e.g. `/hardware/raspberry`. The website adds the docs version.
 - `verified`: `true` once a maintainer has checked every value. Entries imported from the old website start without it; the website shows their numbers as unchecked.

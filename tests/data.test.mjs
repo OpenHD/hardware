@@ -42,6 +42,18 @@ test('every row of the old website tables is in the database', () => {
   }
 });
 
+test('every overlay of the old camera table is a driver', () => {
+  // The docs tables show `driver`; notes are not shown there. IMX462 (Pivariety) listed "2", see TODO.md
+  const overlays = {
+    'arducam-skymaster-hdr-imx708': 'libcamera_imx708', 'arducam-skyvision-pro-imx519': 'libcamera_imx519', 'arducam-imx477m': 'libcamera_imx477',
+    'raspberry-pi-camera-v1': 'MMAL', 'raspberry-pi-camera-v2': 'MMAL', 'raspberry-pi-camera-hq': 'MMAL', 'arducam-imx477-mini': 'libcamera_imx477', 'arducam-imx519-mini': 'libcamera_imx519',
+    'arducam-starvis-imx290': 'libcamera_imx290', 'arducam-starvis-imx327': 'libcamera_imx327', 'arducam-starvis-imx462': 'libcamera_imx462',
+    'veye-imx327e': 'veye_cam2m',
+  };
+  const byId = new Map(hw.cameras.map((c) => [c.id, c]));
+  for (const [id, driver] of Object.entries(overlays)) assert.equal(byId.get(id)?.driver, driver, id);
+});
+
 test('Igor view has the fields of Igor\'s catalog feed', () => {
   const v = igorView(hw);
   assert.ok(v.devices.length >= 25);

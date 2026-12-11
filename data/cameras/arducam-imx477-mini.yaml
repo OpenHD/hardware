@@ -11,11 +11,12 @@ csi_lanes: 2
 features:
   - high_quality
 field_of_use: Normal
+driver: libcamera_imx477
 boards:
   - raspberry-pi-cm4
   - raspberry-pi-4b
   - raspberry-pi-3b-plus
-notes: libcamera_imx477 support. Compact version of HQ camera.
+notes: Compact version of HQ camera.
 lifecycle: active
 support:
   "2.6": supported

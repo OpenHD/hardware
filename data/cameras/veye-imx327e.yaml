@@ -11,11 +11,12 @@ csi_lanes: 2
 features:
   - low_light
 field_of_use: Low Light
+driver: veye_cam2m
 boards:
   - raspberry-pi-cm4
   - raspberry-pi-4b
   - raspberry-pi-3b-plus
-notes: veye_cam2m overlay support. Professional low-light camera.
+notes: Professional low-light camera.
 lifecycle: active
 support:
   "2.6": supported

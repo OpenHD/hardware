@@ -11,12 +11,13 @@ csi_lanes: 2
 features:
   - high_quality
 field_of_use: HQ Mini, fixed focus
+driver: libcamera_imx519
 boards:
   - raspberry-pi-cm4
   - raspberry-pi-4b
   - raspberry-pi-3b-plus
 part_number: B0391
-notes: libcamera_imx519 support. High quality mini camera with fixed focus.
+notes: High quality mini camera with fixed focus.
 lifecycle: active
 support:
   "2.6": supported

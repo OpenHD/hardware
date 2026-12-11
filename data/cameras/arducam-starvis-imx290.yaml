@@ -13,11 +13,12 @@ features:
   - starvis
   - ir_cut
 field_of_use: Low Light
+driver: libcamera_imx290
 boards:
   - raspberry-pi-cm4
   - raspberry-pi-4b
   - raspberry-pi-3b-plus
-notes: libcamera_imx290 support. Excellent low-light performance.
+notes: Excellent low-light performance.
 lifecycle: active
 support:
   "2.6": supported

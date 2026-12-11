@@ -1,5 +1,7 @@
 # Adding or correcting hardware
 
+By contributing you agree that your data is published under CC BY-SA 4.0 and code under GPL-3.0 (see README).
+
 Not into Git? [Open an issue](https://github.com/OpenHD/hardware/issues/new?template=hardware.yml) and we add it.
 
 1. Copy a similar file, e.g. `data/wifi/asus-usb-ac56.yaml`, and name it after the new `id`.

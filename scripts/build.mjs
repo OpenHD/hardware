@@ -15,6 +15,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
 const DIST = join(ROOT, 'dist');
 export const SCHEMA_VERSION = 1;
+/** Data and schemas; pictures carry their own license in image.license */
+export const LICENSE = 'CC-BY-SA-4.0';
 
 /** folder in data/ → schema file and the key in hardware.json */
 export const KINDS = [
@@ -121,7 +123,7 @@ export function assemble(db, { commit = null, generated = null } = {}) {
   out.fc_firmware.sort(byPosition);
   for (const k of ['boards', 'cameras', 'chipsets', 'wifi', 'antennas', 'flight_controllers']) out[k].sort(byName);
   const counts = Object.fromEntries(KINDS.map((k) => [k.key, out[k.key].length]));
-  return { schema_version: SCHEMA_VERSION, generated, commit, counts, ...out };
+  return { schema_version: SCHEMA_VERSION, license: LICENSE, generated, commit, counts, ...out };
 }
 
 /** Igor's devices and manufacturers, the same shape as Igor's own catalog feed. */
@@ -130,6 +132,7 @@ export function igorView(hw) {
   const used = new Set(hw.targets.map((t) => t.manufacturer));
   return {
     schema_version: SCHEMA_VERSION,
+    license: LICENSE,
     generated: hw.generated,
     commit: hw.commit,
     manufacturers: hw.manufacturers.filter((m) => m.imagewriter && used.has(m.id)).map((m) => ({
@@ -176,12 +179,14 @@ function main() {
   json('hardware.json', hw);
   json('igor.json', igorView(hw));
   for (const k of KINDS) {
-    json(`${k.dir}.json`, { schema_version: SCHEMA_VERSION, generated: hw.generated, commit: hw.commit, [k.key]: hw[k.key] });
+    json(`${k.dir}.json`, { schema_version: SCHEMA_VERSION, license: LICENSE, generated: hw.generated, commit: hw.commit, [k.key]: hw[k.key] });
     writeFileSync(join(DIST, 'csv', `${k.dir}.csv`), toCsv(hw[k.key]));
   }
   cpSync(join(ROOT, 'schema'), join(DIST, 'schema'), { recursive: true });
   if (existsSync(join(ROOT, 'images'))) cpSync(join(ROOT, 'images'), join(DIST, 'images'), { recursive: true });
   writeFileSync(join(DIST, '.nojekyll'), '');
+  // Data for programs, not for search engines (a robots.txt below the domain root is only a hint)
+  writeFileSync(join(DIST, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
   writeFileSync(join(DIST, 'index.html'), indexPage(hw));
   console.log('wrote dist/');
 }
@@ -190,6 +195,7 @@ function indexPage(hw) {
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   const rows = KINDS.map((k) => `<tr><td>${esc(k.dir)}</td><td>${hw.counts[k.key]}</td><td><a href="${k.dir}.json">JSON</a> · <a href="csv/${k.dir}.csv">CSV</a> · <a href="schema/${k.schema}.schema.json">schema</a></td></tr>`).join('\n');
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
 <title>OpenHD hardware database</title>
 <style>body{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1b1f24}a{color:#005f91}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:.35rem .5rem;border-bottom:1px solid #d0d7de}code{background:#f3f4f6;padding:0 .25rem}</style></head>
 <body><h1>OpenHD hardware database</h1>
@@ -198,6 +204,7 @@ function indexPage(hw) {
 <table><thead><tr><th>Kind</th><th>Entries</th><th>Files</th></tr></thead><tbody>
 ${rows}
 </tbody></table>
+<p>Data and schemas: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, OpenHD contributors. Pictures: see the license of each entry.</p>
 <p>Built from <code>${esc(hw.commit ?? 'local')}</code> on ${esc(hw.generated ?? '')}.</p></body></html>
 `;
 }

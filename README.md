@@ -65,3 +65,11 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to add hardware.
 ## History
 
 The first data (December 2026) was imported from the website's hardware pages (`docs/hardware/*.md`), its `static/data/hardware-configurator.json`, and Igor's device list. Where the configurator and the pages disagreed, the pages won. Values only the configurator had (power, interfaces, latency tier, price range) are kept but not verified.
+
+## License
+
+- **Data and schemas** (`data/`, `schema/`, the published JSON/CSV): [CC BY-SA 4.0](LICENSE-DATA) – credit "OpenHD contributors" and share changes under the same license.
+- **Pictures** (`images/`): each entry names the license of its pictures in `images[].license`. Pictures taken over from the website are marked as not yet checked.
+- **Scripts** (`scripts/`, `tests/`): [GPL-3.0](LICENSE), like OpenHD.
+
+The published files are meant for programs; the Pages site asks search engines not to index it.

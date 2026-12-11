@@ -83,3 +83,28 @@ test('CSV quotes separators and defuses formulas', () => {
   const csv = toCsv([{ id: 'a', name: 'x, "y"', tx_power: '=1+1', bands: ['2.4', '5.8'] }]);
   assert.equal(csv, 'id,name,tx_power,bands\na,"x, ""y""","\'=1+1","2.4; 5.8"\n');
 });
+
+test('support ranges: exceptions, exclusive ends, one status per line', async () => {
+  const { checkSupport, statusAt, supportByLine } = await import('../scripts/versions.mjs');
+  const s = { '2.6': 'supported', '2.6.2': 'unsupported', '>=3.0.0-rc1 <3.0.2': 'experimental', '>=3.0.2 <=3.0.5': 'supported' };
+  assert.deepEqual(checkSupport(s), []);
+  assert.equal(statusAt(s, '2.6.1'), 'supported');
+  assert.equal(statusAt(s, '2.6.2'), 'unsupported');
+  assert.equal(statusAt(s, '3.0.0-rc1'), 'experimental');
+  assert.equal(statusAt(s, '3.0.2'), 'supported');
+  assert.equal(statusAt(s, '3.0.6'), undefined);
+  assert.deepEqual(supportByLine(s, ['2.6', '3.0']), { '2.6': 'supported', '3.0': 'supported' });
+  assert.equal(checkSupport({ '2.6': 'supported', '>=2.6.3 <3.0': 'limited' }).length, 1, 'partial overlap is an error');
+  assert.equal(checkSupport({ 'two six': 'supported' }).length, 1);
+  assert.deepEqual(supportByLine({ '>2.6.99999': 'supported' }, ['2.6']), { '2.6': 'supported' }, 'no fixed patch ceiling');
+  assert.deepEqual(supportByLine({ '>=3.0.0-rc1 <3.0.0-rc3': 'experimental', '3.0.0-rc1': 'unsupported' }, ['3.0']), { '3.0': 'experimental' }, 'interval after a bound counts');
+  assert.deepEqual(supportByLine({ '2.6.0 - 2.6.4': 'supported', '>=2.6.5 <2.7': 'unsupported' }, ['2.6']), { '2.6': 'unsupported' });
+  assert.deepEqual(supportByLine({ '>3.0.0 <3.0.2-rc1': 'supported' }, ['3.0']), { '3.0': 'supported' }, 'range ending before a prerelease');
+  assert.equal(checkSupport({ '3.0': 'supported', '<3.0.0': 'unsupported' }).length, 1, 'overlap only on 3.0 pre-releases is caught');
+  assert.deepEqual(checkSupport({ '2.6': 'supported', '2.6.0 - 2.6.3 || 2.6.5': 'limited' }), [], 'split union inside a line');
+  assert.equal(checkSupport({ '2.6.0 - 2.6.4 || >=2.6.5-0 <2.7.0-0': 'supported', '2.6': 'limited' }).length, 1, 'same versions written as a union');
+  assert.deepEqual(supportByLine({ '0.0': 'unsupported' }), { '0.0': 'unsupported' }, 'whole line 0.0');
+  const one = assemble({ ...db, chipsets: [{ id: 'x', name: 'X', support: { '>=2.6.3': 'supported', '2.6.0 - 2.6.2': 'unsupported' } }] });
+  assert.deepEqual(one.chipsets[0].support, { '2.6': 'supported', '3.0': 'supported' }, 'open-ended range reaches 3.0');
+  assert.ok(one.chipsets[0].support_ranges);
+});

@@ -10,6 +10,7 @@ import { execFileSync } from 'node:child_process';
 import YAML from 'yaml';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
+import { checkSupport, linesIn, supportByLine, hasRanges } from './versions.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
@@ -63,6 +64,7 @@ export function load() {
         for (const e of validate.errors) errors.push(`${where}: ${e.instancePath || '/'} ${e.message}${e.params?.additionalProperty ? ` (${e.params.additionalProperty})` : ''}${e.params?.unevaluatedProperty ? ` (${e.params.unevaluatedProperty})` : ''}${e.params?.allowedValues ? ` (${e.params.allowedValues.join(', ')})` : ''}`);
         continue;
       }
+      for (const e of checkSupport(entry.support)) errors.push(`${where}: ${e}`);
       if (entry.id !== basename(f, extname(f))) errors.push(`${where}: id "${entry.id}" must equal the file name`);
       db[kind.key].push(entry);
     }
@@ -122,8 +124,16 @@ export function assemble(db, { commit = null, generated = null } = {}) {
   out.targets.sort(byPosition);
   out.fc_firmware.sort(byPosition);
   for (const k of ['boards', 'cameras', 'chipsets', 'wifi', 'antennas', 'flight_controllers']) out[k].sort(byName);
+  // support: one status per line for tables; the ranges as written stay in support_ranges
+  const all = Object.values(out).flat();
+  const lines = linesIn(all.flatMap((e) => Object.keys(e.support ?? {})));
+  for (const e of all) {
+    if (!e.support) continue;
+    if (hasRanges(e.support)) e.support_ranges = e.support;
+    e.support = supportByLine(e.support, lines);
+  }
   const counts = Object.fromEntries(KINDS.map((k) => [k.key, out[k.key].length]));
-  return { schema_version: SCHEMA_VERSION, license: LICENSE, generated, commit, counts, ...out };
+  return { schema_version: SCHEMA_VERSION, license: LICENSE, generated, commit, lines, counts, ...out };
 }
 
 /** Igor's devices and manufacturers, the same shape as Igor's own catalog feed. */

@@ -26,6 +26,12 @@ lifecycle: legacy
 support:
   "2.6": supported
 docs: /hardware/raspberry
+images:
+  - file: images/boards/raspberry-pi-2b-v1-2.webp
+    alt: "Raspberry Pi 2B v1.2"
+    source: "DietPi website (github.com/MichaIng/DietPi-Website, images/sbc_images/raspberrypi2.jpg); resized and converted to WebP"
+    license: "CC-BY-SA-4.0"
+    author: "DietPi"
 price:
   range: low
 sources:

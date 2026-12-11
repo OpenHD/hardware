@@ -27,5 +27,5 @@ Open questions about the data. Fix the entry, tick the box (or delete the line) 
 ## Pictures and licenses
 
 - [ ] **Picture licenses:** the five photos taken over from the website (BLM8812EU, Taobao card, FLIR Boson 320, Hti-201, Hti-301) say "unknown". Find the source or replace them with own photos.
-- [ ] **More pictures:** most entries have none yet; see CONTRIBUTING.md for the rules.
+- [ ] **More pictures:** 21 photos from DietPi-Website, Wikimedia Commons and the Raspberry Pi documentation (all CC). Not exhaustive: run `grep -L "^images:" data/*/*.yaml` for every entry without a picture. Known gaps: Radxa photos (docs/static/home/product-pictures; license notice covers "documentation text", photos unclear – ask Radxa, then re-add ROCK 3B/3C, CM3, Cubie A7S/A7Z, IMX219 from git history), Luckfox (docs have no license; ask Luckfox), Orange Pi CM4, Pi Camera V1, Radxa Core3566 and IMX415, X20/X21, Arducam/VEYE cameras, WiFi adapters.
 - [ ] **Logos:** Arducam and VEYE use the sponsor logos from the website (colour PNG). A one-colour SVG would match the others.

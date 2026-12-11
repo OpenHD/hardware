@@ -29,6 +29,12 @@ lifecycle: active
 support:
   "2.6": supported
 docs: /hardware/raspberry
+images:
+  - file: images/boards/raspberry-pi-3b.webp
+    alt: "Raspberry Pi 3B"
+    source: "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_3_Model_B.jpg; resized and converted to WebP"
+    license: "CC0-1.0"
+    author: "JvA43"
 price:
   range: low
 sources:
